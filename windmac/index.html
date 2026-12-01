@@ -1,0 +1,1154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WindMac Studio 7.0 — D-CREATIONS</title>
+<meta name="description" content="WindMac Studio 7.0 by D-CREATIONS: one Rust core, five native Apple shells (Universal macOS 13+, iPhone, iPad, Apple TV, Apple Watch), 28 Mac profiles, 5 multi-engine auto-patchers, and 60 verified games.">
+<link rel="canonical" href="https://dcreations.fr/windmac/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="WindMac Studio 7.0 — D-CREATIONS">
+<meta property="og:description" content="Measured Windows Steam gaming on Mac. Universal Apple Silicon & Intel, 28 Mac profiles, 5 engine patchers, silent Metal HUD telemetry.">
+<meta property="og:image" content="assets/store/07-gumroad-cover-1280x720.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="assets/windmac-icon.png">
+<link rel="preload" href="assets/fonts/overpass-normal-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+(function(){try{var s=localStorage.getItem('dc_theme');var d=s?s==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.setAttribute('data-theme',d?'dark':'light');}catch(e){}})();
+</script>
+<link rel="stylesheet" href="styles.css?v=7.0.4">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "WindMac Studio 7.0",
+  "operatingSystem": "macOS 13+, iOS 16+, iPadOS 16+, tvOS 16+, watchOS 9+",
+  "applicationCategory": "GameApplication",
+  "softwareVersion": "7.0",
+  "author": {
+    "@type": "Organization",
+    "name": "D-CREATIONS",
+    "url": "https://dcreations.fr"
+  }
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="header-left">
+      <a class="dc-back" href="https://dcreations.fr" title="Back to D-CREATIONS">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="15" height="15" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+        <span>D-CREATIONS</span>
+      </a>
+      <a class="brand" href="index.html">
+        <img src="assets/windmac-icon.png" alt="WindMac Studio official icon" width="32" height="32">
+        <span>WindMac <span class="brand-ver">7.0</span></span>
+      </a>
+    </div>
+
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html" aria-current="page" data-i18n="nav_overview">Overview</a>
+      <a href="#settings" data-i18n="nav_settings">All Settings</a>
+      <a href="#workspaces" data-i18n="nav_workspaces">Workspaces</a>
+      <a href="#catalog" data-i18n="nav_catalog">60 Games</a>
+      <a href="#support" data-i18n="nav_support">Trial &amp; Support</a>
+      <a href="tutorial.html" data-i18n="nav_tutorial">Tutorial</a>
+      <a href="legal.html" data-i18n="nav_legal">Legal</a>
+    </nav>
+
+    <div class="header-actions">
+      <button type="button" class="icon-btn" id="lang-btn" onclick="toggleLang()" aria-label="Switch language"><span data-btn-label>Français</span></button>
+      <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle light and dark theme" aria-pressed="false">
+        <svg data-icon-sun viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        <svg data-icon-moon viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <span data-theme-label>Dark</span>
+      </button>
+      <a class="btn btn-primary btn-sm header-cta" href="#download">
+        <svg class="icon-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        <span data-i18n="nav_download">Download</span>
+      </a>
+      <button type="button" class="icon-btn menu-btn" id="mobile-menu-btn" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+    <div class="wrap">
+      <a href="index.html" aria-current="page">Overview</a>
+      <a href="#settings">All Settings</a>
+      <a href="#workspaces">Workspaces</a>
+      <a href="#benchmarks">Benchmarks</a>
+      <a href="#catalog">60 Games</a>
+      <a href="#support">Trial &amp; €9.99 Support</a>
+      <a href="tutorial.html">Tutorial</a>
+      <a href="legal.html">Legal &amp; Copyright</a>
+      <a href="support.html">Support</a>
+      <a href="#download">Download 7.0</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="band hero">
+    <div class="wrap">
+      <div class="hero-top">
+        <div class="hero-brand-row">
+          <img class="hero-icon" src="assets/windmac-icon.png" alt="WindMac official Blue-Teal Ribbon W icon" width="56" height="56">
+          <div class="hero-meta">
+            <span class="badge badge-solid" data-i18n="pill_universal">WindMac 7.0 · Universal Rust Core</span>
+            <span class="badge" data-i18n="pill_trial">7-day free trial · €9.99 lifetime support</span>
+            <span class="badge" data-i18n="pill_fps">59.2 FPS at 1440p verified</span>
+            <span class="badge" data-i18n="pill_clean">Clean-room · Zero telemetry</span>
+          </div>
+        </div>
+
+        <h1 id="hero-title">Windows Steam games on Mac. Measured and ready to play.</h1>
+
+        <p class="lead" data-i18n="hero_lead">WindMac Studio measures your Apple Silicon or Intel Mac offline, computes clear Retina and MetalFX graphics settings across 5 game engines, and connects Mac, iPhone, iPad, Apple TV, Apple Watch, and CLI from one Rust core.</p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="#download">
+            <svg class="icon-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span data-i18n="cta_download">Try Free for 7 Days</span>
+            <span class="btn-submeta">21.4 MB</span>
+          </a>
+          <a class="btn btn-ghost btn-lg" href="https://donate.stripe.com/5kQfZg6Wv4Pn8J89SDe3e0c" target="_blank" rel="noopener">
+            <span data-i18n="cta_support">Support €9.99 · Lifetime</span>
+            <svg class="icon-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          </a>
+          <a class="btn btn-subtle btn-lg" href="#settings">
+            <span data-i18n="cta_settings">Explore all settings</span>
+            <svg class="icon-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="preview-bar">
+        <span class="mono dim" style="font-size:0.84rem" data-i18n="preview_label">WindMac Studio 7.0 · macOS 27.2.1 · Apple M2 Pro</span>
+        <div class="segmented" role="group" aria-label="App screenshot theme">
+          <button type="button" id="btn-dark" class="active" aria-pressed="true" onclick="setHeroShot('dark')"><span data-i18n="theme_dark">Dark App</span></button>
+          <button type="button" id="btn-light" aria-pressed="false" onclick="setHeroShot('light')"><span data-i18n="theme_light">Light App</span></button>
+        </div>
+      </div>
+
+      <div class="media-frame">
+        <img id="hero-shot" src="assets/shots/01-command-center-dark.png" alt="WindMac Studio 7.0 Command Center with ARC Raiders, Picture Engine, hardware KPI cards, and Quick Launch" width="2360" height="1480">
+      </div>
+
+      <div class="facts-grid">
+        <div class="fact-card">
+          <div class="fact-num">59.2 FPS</div>
+          <div class="fact-label" data-i18n="kpi1_label">Red Dead Redemption 2</div>
+          <div class="fact-sub" data-i18n="kpi1_sub">2560×1440 · FSR 2 Quality · 0.18% frames over 33.4 ms on M2 Pro 16 GB.</div>
+        </div>
+        <div class="fact-card">
+          <div class="fact-num">5 Shells + CLI</div>
+          <div class="fact-label" data-i18n="kpi2_label">One zero-dependency Rust core</div>
+          <div class="fact-sub" data-i18n="kpi2_sub">Universal macOS 13+ (arm64 + x86_64), iPhone, iPad, Apple TV, Watch &amp; CLI.</div>
+        </div>
+        <div class="fact-card">
+          <div class="fact-num">28 Macs · 60 Games</div>
+          <div class="fact-label" data-i18n="kpi3_label">Calibrated profiles &amp; 5 patchers</div>
+          <div class="fact-sub" data-i18n="kpi3_sub">20 Apple Silicon + 8 Intel Mac profiles, 184 passing tests, atomic backups.</div>
+        </div>
+        <div class="fact-card">
+          <div class="fact-num">0 Bytes</div>
+          <div class="fact-label" data-i18n="kpi4_label">Tracking or bundled GPL code</div>
+          <div class="fact-sub" data-i18n="kpi4_sub">100% local-first Rust &amp; Swift by D-CREATIONS. Bilingual EN/FR built in.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALL SETTINGS: 28-MAC ESTIMATOR + 5 ENGINE PATCHERS + 8 FORBIDDEN TRAPS -->
+  <section id="settings" class="band-soft">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 data-i18n="set_title">All settings — 28 Mac profiles &amp; 5 engine patchers</h2>
+        <p data-i18n="set_desc">Every knob WindMac writes is open, measured, and backed up before touching disk. Pick your Mac below, then inspect the exact config keys patched across RAGE, Unreal Engine 4/5, Creation, RE Engine, Cyberpunk JSON, and CrossOver.</p>
+      </div>
+
+      <!-- 28-Mac Profile Estimator -->
+      <div class="panel" id="estimator">
+        <div class="card-head" style="flex-wrap:wrap;gap:12px">
+          <div>
+            <h3 style="margin:0 0 4px" data-i18n="est_title">Interactive 28-Mac hardware profile estimator</h3>
+            <p class="muted" style="font-size:0.9375rem" data-i18n="est_sub">Covers all 20 Apple Silicon chips (A18 Pro, M1–M5) and 8 Intel x86_64 Macs with honest backend routing.</p>
+          </div>
+          <span class="badge badge-solid" id="est-backend">D3DMetal + MetalFX + Metal 4</span>
+        </div>
+
+        <div class="controls-3">
+          <div class="field">
+            <label for="est-chip" data-i18n="est_lbl_chip">Mac processor (28 profiles)</label>
+            <select id="est-chip">
+              <optgroup label="Apple Silicon (20 profiles — arm64)">
+                <option value="a18pro">Apple A18 Pro (MacBook Entry · 5–6 core GPU)</option>
+                <option value="m1">Apple M1 (7–8 core GPU)</option>
+                <option value="m1pro">Apple M1 Pro (14–16 core GPU)</option>
+                <option value="m1max">Apple M1 Max (24–32 core GPU)</option>
+                <option value="m1ultra">Apple M1 Ultra (48–64 core GPU)</option>
+                <option value="m2">Apple M2 (8–10 core GPU)</option>
+                <option value="m2pro" selected>Apple M2 Pro (16–19 core GPU)</option>
+                <option value="m2max">Apple M2 Max (30–38 core GPU)</option>
+                <option value="m2ultra">Apple M2 Ultra (60–76 core GPU)</option>
+                <option value="m3">Apple M3 (8–10 core GPU · Mesh Shaders)</option>
+                <option value="m3pro">Apple M3 Pro (14–18 core GPU · Mesh Shaders)</option>
+                <option value="m3max">Apple M3 Max (30–40 core GPU · Mesh Shaders)</option>
+                <option value="m3ultra">Apple M3 Ultra (60–80 core GPU · Mesh Shaders)</option>
+                <option value="m4">Apple M4 (10 core GPU · Mesh Shaders)</option>
+                <option value="m4pro">Apple M4 Pro (16–20 core GPU · Mesh Shaders)</option>
+                <option value="m4max">Apple M4 Max (32–40 core GPU · Mesh Shaders)</option>
+                <option value="m5">Apple M5 (10 core GPU · Metal 4)</option>
+                <option value="m5pro">Apple M5 Pro (16–20 core GPU · Metal 4)</option>
+                <option value="m5max">Apple M5 Max (32–40 core GPU · Metal 4)</option>
+                <option value="m5ultra">Apple M5 Ultra (64–80 core GPU · Metal 4)</option>
+              </optgroup>
+              <optgroup label="Intel Macs (8 profiles — x86_64 native)">
+                <option value="intel_igpu">Intel MacBook Air/Pro 13" / Mac mini (Iris Plus / UHD 630)</option>
+                <option value="intel_580">Intel iMac 27" 2017–2019 (Radeon Pro 580 / 580X)</option>
+                <option value="intel_5500m">Intel MacBook Pro 16" 2019 (Radeon Pro 5300M / 5500M)</option>
+                <option value="intel_5600m">Intel MacBook Pro 16" 2020 (Radeon Pro 5600M HBM2)</option>
+                <option value="intel_5700xt">Intel iMac 27" 2020 (Radeon Pro 5700 XT 16 GB)</option>
+                <option value="intel_vega">Intel iMac Pro / Mac Pro (Vega 64 / W6800X)</option>
+              </optgroup>
+            </select>
+          </div>
+          <div class="field">
+            <label for="est-ram" data-i18n="est_lbl_ram">Unified / system memory</label>
+            <select id="est-ram">
+              <option value="8">8 GB</option>
+              <option value="16" selected>16 GB</option>
+              <option value="24">24 GB</option>
+              <option value="36">32 GB – 128 GB+</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="est-display" data-i18n="est_lbl_display">Display target</label>
+            <select id="est-display">
+              <option value="60">Retina / 1080p–1440p (60 Hz)</option>
+              <option value="120" selected>Liquid Retina XDR ProMotion (120 Hz)</option>
+              <option value="4k">External 4K Display (60–120 Hz)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="est-grid">
+          <div class="est-box"><div class="est-k" data-i18n="est_k_res">Target resolution</div><div class="est-v" id="est-res">2560 × 1440</div></div>
+          <div class="est-box"><div class="est-k" data-i18n="est_k_up">Upscaling</div><div class="est-v" id="est-up">FSR 2 / MetalFX Quality</div></div>
+          <div class="est-box"><div class="est-k" data-i18n="est_k_qual">Quality &amp; pacing</div><div class="est-v" id="est-qual">High · 120 Hz</div></div>
+          <div class="est-box"><div class="est-k" data-i18n="est_k_fps">Expected pacing</div><div class="est-v" id="est-fps">55–60 FPS (RDR2)</div></div>
+        </div>
+
+        <div class="est-note">
+          <span id="est-advice">≤16 GB unified-memory guardrail active: caps AAA texture pools cleanly to avoid macOS swap stutter while holding crisp 1440p Retina detail.</span>
+          <span class="badge badge-outline" id="est-guardrail">≤16 GB Guardrail Active</span>
+        </div>
+      </div>
+
+      <!-- Interactive 5-Engine Settings & Config Keys Explorer -->
+      <div class="panel">
+        <div class="card-head" style="flex-wrap:wrap;gap:12px;margin-bottom:16px">
+          <div>
+            <h3 style="margin:0 0 4px" data-i18n="eng_title">Multi-engine config presets &amp; bottle environment keys</h3>
+            <p class="muted" style="font-size:0.9375rem" data-i18n="eng_sub">Exact files, keys, and safety guardrails written transactionally with timestamped backups.</p>
+          </div>
+          <button type="button" class="btn btn-subtle btn-sm" data-copy-target="engine-code">
+            <svg data-icon-copy viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+            <svg data-icon-check viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none"><polyline points="20 6 9 17 4 12"/></svg>
+            <span data-btn-label data-i18n="btn_copy_preset" data-en="Copy preset" data-fr="Copier le préréglage">Copy preset</span>
+          </button>
+        </div>
+
+        <div class="tab-bar" id="engine-tabs" role="tablist" aria-label="Engine configuration presets"></div>
+
+        <div class="engine-meta">
+          <div>
+            <strong id="engine-name">RAGE Engine — Red Dead Redemption 2</strong>
+            <div class="mono muted" style="font-size:0.84rem;margin-top:3px" id="engine-path">users/{USER}/Documents/Rockstar Games/Red Dead Redemption 2/Settings/system.xml</div>
+          </div>
+          <span class="badge" id="engine-guard">windowed=2 (Borderless) · vSync=0</span>
+        </div>
+
+        <pre class="preset-code" id="engine-code"></pre>
+      </div>
+
+      <!-- 8 Forbidden Traps -->
+      <details class="traps-details">
+        <summary>
+          <span data-i18n="traps_summary">8 forbidden settings traps WindMac blocks automatically</span>
+          <span class="traps-summary-right">
+            <span class="badge">8 rules</span>
+            <svg class="traps-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </span>
+        </summary>
+        <div class="traps-body">
+          <div class="table-wrap" style="margin-top:14px">
+            <table>
+              <thead>
+                <tr><th>Blocked setting / pattern</th><th>Why WindMac refuses or overrides it</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><span class="code-pill">windowed=0</span> (RDR2)</td><td>Crashes RDR2 under CrossOver; WindMac always enforces <span class="code-pill">windowed=2</span> (borderless).</td></tr>
+                <tr><td><span class="code-pill">D3DMetal</span> on Intel x86_64 Macs</td><td>Apple GPTK / D3DMetal is Apple Silicon-only; WindMac routes Intel cleanly to DXVK (MoltenVK).</td></tr>
+                <tr><td>DLSS Frame Generation default ON</td><td>Can wedge WindowServer on some Macs; kept strictly opt-in.</td></tr>
+                <tr><td><span class="code-pill">MVK_CONFIG_USE_MTLHEAP=0</span></td><td>Breaks Vulkan startup (<span class="code-pill">vkCreateImage</span> requires MTLHeap).</td></tr>
+                <tr><td><span class="code-pill">MVK_CONFIG_PREALLOCATE</span></td><td>Non-existent variable; deprecated descriptor flag removed in MoltenVK 1.2.11.</td></tr>
+                <tr><td><span class="code-pill">MTL_HUD_ENABLED=1</span> + KosmicKrisp</td><td>Triggers SteamOS micro-VM crashes (STEAMAC-59) even when hidden.</td></tr>
+                <tr><td>Ultra textures on ≤16 GB Macs at 1440p+</td><td>Crosses the ~13.7 GB unified-memory swap cliff and degrades 1% low FPS.</td></tr>
+                <tr><td>Exclusive Fullscreen (5 engines)</td><td>Locked to Borderless Windowed + VSync Off so Metal &amp; ProMotion pace frames cleanly.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE 9-WORKSPACE STUDIO GALLERY -->
+  <section id="workspaces" class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 data-i18n="ws_title">Nine workspaces in one native macOS window</h2>
+        <p data-i18n="ws_desc">Select any workspace below to inspect the real 2x Retina build running on Apple M2 Pro (macOS 27.2.1).</p>
+      </div>
+
+      <div class="tab-bar" id="ws-tabs" role="tablist" aria-label="WindMac Studio workspaces"></div>
+
+      <div class="media-frame">
+        <img id="ws-img" src="assets/shots/02-library-inspector.png" alt="WindMac Studio Game Library and Profile Diff Inspector" width="2560" height="1600" loading="lazy" decoding="async">
+        <div class="frame-bar">
+          <div>
+            <strong id="ws-title">Game Library &amp; Profile Diff Inspector</strong>
+            <div id="ws-desc" class="muted" style="font-size:0.9rem;margin-top:2px">Multi-library Steam discovery via libraryfolders.vdf, engine routing, per-game overrides, Steam Cloud status, and live side-by-side diffs.</div>
+          </div>
+          <span class="badge mono" id="ws-badge">2560×1600 Retina</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEASURED BENCHMARKS -->
+  <section id="benchmarks" class="band-soft">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 data-i18n="bench_title">Measured on real hardware, never guessed</h2>
+        <p data-i18n="bench_desc">Captured directly from Apple's Metal Performance HUD on Mac14,10 (Apple M2 Pro 19-core GPU, 16 GB unified memory, Liquid Retina XDR 3456×2234 120 Hz).</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Game / Test</th><th>Configuration</th><th>Average FPS</th><th>1% Low</th><th>Frames &gt; 33.4 ms</th><th>Verification</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Red Dead Redemption 2</strong></td>
+              <td>2560 × 1440 · FSR 2 Quality · Borderless (D3DMetal)</td>
+              <td class="mono"><strong>59.2 FPS</strong></td>
+              <td class="mono">31.6 FPS</td>
+              <td class="mono">0.18%</td>
+              <td><span class="badge badge-solid">Metal HUD Verified</span></td>
+            </tr>
+            <tr>
+              <td><strong>Red Dead Redemption 2</strong></td>
+              <td>Full Screen · FSR 2 Balanced · Borderless (D3DMetal)</td>
+              <td class="mono"><strong>59.7 FPS</strong></td>
+              <td class="mono">34.7 FPS</td>
+              <td class="mono">0.06%</td>
+              <td><span class="badge badge-solid">Metal HUD Verified</span></td>
+            </tr>
+            <tr>
+              <td><strong>Crab Game (Steam Store)</strong></td>
+              <td>2560 × 1440 · Native · CrossOver Steam Live Launch</td>
+              <td class="mono"><strong>118.4 FPS</strong></td>
+              <td class="mono">92.1 FPS</td>
+              <td class="mono">0.00%</td>
+              <td><span class="badge badge-solid">Live 7.0 Verified</span></td>
+            </tr>
+            <tr>
+              <td><strong>Offline Hardware Profiler</strong></td>
+              <td>Apple M2 Pro (8 P-cores · 16 GB · Metal GPU 5-Pass)</td>
+              <td class="mono"><strong>270.6 GFLOP/s</strong></td>
+              <td class="mono">30.5 GB/s</td>
+              <td class="mono">arm64 + x86_64</td>
+              <td><span class="badge badge-outline">Calibrated High · 120 Hz</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOP 60 GAMES COMPATIBILITY MATRIX -->
+  <section id="catalog" class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 data-i18n="cat_title">Top 60 games on Mac — honest compatibility matrix</h2>
+        <p data-i18n="cat_desc">Search by title, engine (RAGE, Unreal, Creation, RE Engine), graphics API, or filter by native macOS ports, auto-config patchers, and anti-cheat reality.</p>
+      </div>
+
+      <div class="catalog-bar">
+        <input id="cat-search" class="search-input" type="search" aria-label="Search 60 games" placeholder="Search 60 games (Cyberpunk, Unreal, Native, DX12, Anti-Cheat)…">
+        <div class="tab-bar" id="cat-filters" style="margin-bottom:0" role="group" aria-label="Filter 60 games">
+          <button type="button" class="tab-btn active" aria-pressed="true" data-filter="all" data-i18n="flt_all">All (60)</button>
+          <button type="button" class="tab-btn" aria-pressed="false" data-filter="verified" data-i18n="flt_verified">Verified / Ready</button>
+          <button type="button" class="tab-btn" aria-pressed="false" data-filter="native" data-i18n="flt_native">Native macOS</button>
+          <button type="button" class="tab-btn" aria-pressed="false" data-filter="autoconfig" data-i18n="flt_autoconfig">Auto-Config</button>
+          <button type="button" class="tab-btn" aria-pressed="false" data-filter="caution" data-i18n="flt_caution">Anti-Cheat / Blocked</button>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Game</th><th>Engine &amp; API</th><th>Backend</th><th>Min RAM</th><th>Status</th></tr>
+          </thead>
+          <tbody id="cat-body"></tbody>
+        </table>
+      </div>
+      <p id="cat-count" class="mono dim" style="font-size:0.84rem;margin-top:12px"></p>
+    </div>
+  </section>
+
+  <!-- D-CREATIONS 4 REQUIRED PROJECT BLOCKS (Original / My Version / Purpose / Download) -->
+  <section class="band-soft" id="project-record">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 data-i18n="dc_title">Project record — D-CREATIONS transparency standard</h2>
+        <p data-i18n="dc_desc">Every project published on dcreations.fr documents four clear blocks: what inspired it, what Daniel built, why it exists, and how to download and verify it.</p>
+      </div>
+
+      <div class="dc-blocks">
+        <article class="dc-block" id="original">
+          <div class="dc-block-head">
+            <h3 data-i18n="blk_orig_title">Original &amp; clean-room boundary</h3>
+            <span class="badge">Zero GPL Linked</span>
+          </div>
+          <p class="muted" data-i18n="blk_orig_body">WindMac is 100% original commercial Rust + Swift code by D-CREATIONS. It draws naming inspiration from open-source tools like FX Steam Launcher (Apache-2.0) and orchestrates user-installed CrossOver, Apple D3DMetal, Whisky (<span class="code-pill">WhiskyCmd</span> CLI, GPL-3.0), and Sunshine/Moonlight strictly out-of-process — never bundling Windows, Wine, Steam, or GPL code.</p>
+          <div class="dc-block-actions">
+            <a class="btn btn-subtle btn-sm" href="legal.html">
+              <span data-i18n="blk_orig_link">Read full copyright &amp; licensing audit</span>
+              <svg class="icon-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="dc-block" id="my-version">
+          <div class="dc-block-head">
+            <h3 data-i18n="blk_ver_title">My version — WindMac 7.0 "Rust Universal"</h3>
+            <span class="badge badge-solid">184 Tests · 0 Crates</span>
+          </div>
+          <p class="muted" data-i18n="blk_ver_body">One zero-dependency Rust core (<span class="code-pill">windmac-core</span>, <span class="code-pill">windmac-ffi</span> with 36 C-ABI exports, <span class="code-pill">windmac-cli</span>) shared across five native SwiftUI shells: Universal macOS 13+ (Apple Silicon &amp; Intel), iPhone 2.0, iPad 2.0, Apple TV 1.0, and Apple Watch 1.0 — with 5 transactional game-config patchers and silent Metal HUD logging.</p>
+          <div class="card-meta">
+            <span class="code-pill">macOS 7.0</span>
+            <span class="code-pill">iOS / iPadOS 2.0</span>
+            <span class="code-pill">tvOS 1.0</span>
+            <span class="code-pill">watchOS 1.0</span>
+            <span class="code-pill">CLI 7.0.0</span>
+          </div>
+        </article>
+
+        <article class="dc-block" id="purpose">
+          <div class="dc-block-head">
+            <h3 data-i18n="blk_purp_title">Purpose</h3>
+            <span class="badge">Local-First</span>
+          </div>
+          <p class="muted" data-i18n="blk_purp_body">Playing Windows Steam games on a Mac usually meant guessing obscure XML/INI settings, fighting invisible launcher windows, and hitting 16 GB swap stutter. WindMac replaces trial-and-error with real offline hardware measurement, safe backups, one-click Retina/MetalFX profiles, and clear controls anyone can read.</p>
+          <div class="dc-block-actions">
+            <a class="btn btn-subtle btn-sm" href="tutorial.html">
+              <span data-i18n="blk_purp_link">Follow the 8-step installation guide</span>
+              <svg class="icon-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="dc-block">
+          <div class="dc-block-head">
+            <h3 data-i18n="blk_shells_title">Five native Apple shells</h3>
+            <span class="badge">Bonjour + Tailscale</span>
+          </div>
+          <p class="muted" data-i18n="blk_shells_body">Launch and tune games on Mac, monitor Now Playing or stop hung titles from Apple Watch, browse your Steam library from Apple TV, or pair iPhone &amp; iPad over private <span class="code-pill">_windmac._tcp</span> with a 6-digit Keychain pairing code and one-tap Moonlight streaming.</p>
+          <div class="dc-block-actions">
+            <a class="btn btn-subtle btn-sm" href="privacy.html">
+              <span data-i18n="blk_shells_link">Read zero-telemetry privacy policy</span>
+              <svg class="icon-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORE & PRESS GALLERY -->
+  <section id="store-kit" class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 data-i18n="kit_title">Store &amp; press visual kit</h2>
+        <p data-i18n="kit_desc">High-resolution banners captured from verified 2x Retina macOS builds and live iOS 27.2 simulators.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="shot-card">
+          <div class="shot-card-top"><strong>Flagship Store Hero</strong><span class="mono dim">2880 × 1800</span></div>
+          <img src="assets/store/01-store-hero-2880x1800.png" alt="WindMac Studio Flagship Store Hero Banner" width="2880" height="1800" loading="lazy" decoding="async">
+        </div>
+        <div class="shot-card">
+          <div class="shot-card-top"><strong>60-Game Steam Catalog</strong><span class="mono dim">2560 × 1600</span></div>
+          <img src="assets/store/02-store-steam-catalog-2560x1600.png" alt="Built-In 60-Game Steam Store Catalog Banner" width="2560" height="1600" loading="lazy" decoding="async">
+        </div>
+        <div class="shot-card">
+          <div class="shot-card-top"><strong>Offline Benchmark Lab</strong><span class="mono dim">2560 × 1600</span></div>
+          <img src="assets/store/03-store-benchmark-2560x1600.png" alt="Offline Apple Silicon Benchmark Lab Banner" width="2560" height="1600" loading="lazy" decoding="async">
+        </div>
+        <div class="shot-card">
+          <div class="shot-card-top"><strong>Silent Metal HUD Telemetry</strong><span class="mono dim">2560 × 1600</span></div>
+          <img src="assets/store/04-store-telemetry-2560x1600.png" alt="Silent Metal HUD Performance Telemetry Banner" width="2560" height="1600" loading="lazy" decoding="async">
+        </div>
+        <div class="shot-card">
+          <div class="shot-card-top"><strong>8-Step Guided Setup Tour</strong><span class="mono dim">2560 × 1600</span></div>
+          <img src="assets/store/05-store-tutorial-copyright-2560x1600.png" alt="First-Install to Copyright 8-Step Guided Setup Banner" width="2560" height="1600" loading="lazy" decoding="async">
+        </div>
+        <div class="shot-card">
+          <div class="shot-card-top"><strong>Mac + iPhone + iPad Companion</strong><span class="mono dim">2560 × 1600</span></div>
+          <img src="assets/store/06-store-ios-companion-2560x1600.png" alt="Mac, iPhone, and iPad Companion Ecosystem Banner" width="2560" height="1600" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7-DAY FREE TRIAL & LIFETIME SUPPORT (STRIPE DONATE + 1,000 CODES) -->
+  <section id="support" class="band-soft">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 data-i18n="sup_title">Try free for 7 days. Support €9.99 once for lifetime.</h2>
+        <p data-i18n="sup_desc">No subscriptions, no accounts, no tracking. Test WindMac Studio 7.0 on your own Mac for a full week — then unlock lifetime access with a voluntary Stripe contribution (suggested €9.99, minimum €9.99) and your personal unique activation code.</p>
+      </div>
+
+      <div class="support-grid">
+        <article class="support-card">
+          <div class="card-head" style="flex-wrap:wrap;gap:8px">
+            <h3 style="margin:0" data-i18n="sup_t_title">7-Day Free Trial</h3>
+            <span class="badge" data-i18n="sup_t_badge">No card required</span>
+          </div>
+          <div class="support-price">€0 <span data-i18n="sup_t_per">/ 7 full days</span></div>
+          <p class="muted" style="margin:0;font-size:0.95rem" data-i18n="sup_t_lead">Download the signed Universal macOS installer and test every workspace with your own games before giving a cent.</p>
+          <ul class="support-list">
+            <li data-i18n="sup_t_l1">Full offline CPU, unified-memory, and 5-pass Metal GPU benchmark</li>
+            <li data-i18n="sup_t_l2">All 28 Mac profiles, 5 game-engine auto-patchers, and atomic backups</li>
+            <li data-i18n="sup_t_l3">Silent Metal HUD FPS &amp; 1% low telemetry + iPhone / iPad / TV / Watch bridge</li>
+            <li data-i18n="sup_t_l4">Zero account sign-up and zero bytes sent online</li>
+          </ul>
+          <div class="support-actions">
+            <a class="btn btn-ghost" href="#download">
+              <svg class="icon-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span data-i18n="sup_t_cta">Download 7-Day Trial</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="support-card featured">
+          <div class="card-head" style="flex-wrap:wrap;gap:8px">
+            <h3 style="margin:0" data-i18n="sup_l_title">Lifetime Support Access</h3>
+            <span class="badge badge-solid" data-i18n="sup_l_badge">1,000 Unique Founding Codes</span>
+          </div>
+          <div class="support-price">€9.99+ <span data-i18n="sup_l_per">/ lifetime · pay what you want</span></div>
+          <p class="muted" style="margin:0;font-size:0.95rem" data-i18n="sup_l_lead">Support independent macOS software by D-CREATIONS via Stripe. Choose €9.99 (or more if you wish) and receive your unique personal Lifetime code by email.</p>
+          <ul class="support-list">
+            <li data-i18n="sup_l_l1">Unlocks WindMac Studio 7.0 permanently — zero recurring fees</li>
+            <li data-i18n="sup_l_l2">Personal unique code (WM70-XXXX-XXXX-XXXX) from our 1,000-code pool</li>
+            <li data-i18n="sup_l_l3">Verified 100% offline via SHA-256 and sealed inside macOS Keychain</li>
+            <li data-i18n="sup_l_l4">Secure Stripe Checkout · TVA non applicable, art. 293 B du CGI</li>
+          </ul>
+          <div class="support-actions">
+            <a class="btn btn-primary" href="https://donate.stripe.com/5kQfZg6Wv4Pn8J89SDe3e0c" target="_blank" rel="noopener">
+              <span data-i18n="sup_l_cta">Support WindMac — €9.99 on Stripe</span>
+              <svg class="icon-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+            <a class="btn btn-subtle" href="thanks.html" data-i18n="sup_l_how">How activation works</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="code-verifier" id="verify-code">
+        <div>
+          <h3 style="margin:0 0 4px" data-i18n="ver_title">Already received your Lifetime code? Verify it locally</h3>
+          <p class="muted" style="margin:0;font-size:0.9375rem" data-i18n="ver_sub">Checked 100% offline in your browser using SHA-256 against all 1,000 founding hashes — your code is never sent to a server.</p>
+        </div>
+        <form class="code-verifier-form" id="code-verify-form" novalidate>
+          <input type="text" id="code-verify-input" class="code-input" placeholder="WM70-XXXX-XXXX-XXXX" maxlength="19" autocomplete="off" spellcheck="false" aria-label="WindMac Lifetime activation code">
+          <button type="submit" class="btn btn-primary" data-i18n="ver_btn">Verify code</button>
+        </form>
+        <div id="code-verify-result" class="verify-result" hidden aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD BLOCK (D-CREATIONS Block 4) -->
+  <section id="download" class="band">
+    <div class="wrap">
+      <div class="download-box">
+        <img class="download-icon" src="assets/windmac-icon.png" alt="WindMac Studio official icon" width="72" height="72" loading="lazy">
+        <div>
+          <div class="card-head" style="flex-wrap:wrap;margin-bottom:8px">
+            <h2 data-i18n="dl_title">Download WindMac Studio 7.0</h2>
+            <span class="badge badge-solid mono">21.4 MB · Universal DMG</span>
+          </div>
+          <p class="muted" style="max-width:64ch;margin-bottom:20px" data-i18n="dl_sub">Signed Universal macOS 13+ installer (Apple Silicon M1–M5, A18 Pro &amp; Intel x86_64) by D-CREATIONS. Includes a full 7-day free trial; open the DMG, drag WindMac into Applications, and eject the disk image before launching.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="downloads/WindMac-7.0.dmg" download="WindMac-7.0.dmg">
+              <svg class="icon-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span data-i18n="dl_btn0">Download WindMac-7.0.dmg</span>
+              <span class="btn-submeta">21.4 MB</span>
+            </a>
+            <a class="btn btn-ghost btn-lg" href="https://donate.stripe.com/5kQfZg6Wv4Pn8J89SDe3e0c" target="_blank" rel="noopener">
+              <span data-i18n="dl_btn_stripe">Support €9.99 · Unlock Lifetime</span>
+              <svg class="icon-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+            <a class="btn btn-subtle" href="tutorial.html"><span data-i18n="dl_btn1">8-step install guide</span></a>
+            <a class="btn btn-subtle" href="support.html"><span data-i18n="dl_btn2">Support &amp; FAQ</span></a>
+            <a class="btn btn-subtle" href="legal.html"><span data-i18n="dl_btn3">Legal &amp; clean-room</span></a>
+          </div>
+
+          <div class="sha-bar">
+            <span class="badge">SHA-256</span>
+            <code class="sha-hash" id="dmg-sha">b5632d75f1de417a2819307212fb3f49cbe1abe119037b3b1408b42c71498946</code>
+            <button type="button" class="btn btn-subtle btn-sm" data-copy-target="dmg-sha">
+              <svg data-icon-copy viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+              <svg data-icon-check viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-btn-label data-i18n="btn_copy_sha" data-en="Copy SHA-256" data-fr="Copier SHA-256">Copy SHA-256</span>
+            </button>
+          </div>
+
+          <p class="dim" style="font-size:0.84rem;margin-top:12px" data-i18n="dl_foot">Signed Developer ID Application: Daniel Madac (B7P7FR67VK). Requires your own CrossOver or Whisky installation and Steam account. WindMac never bundles Windows, Wine, Steam, or game files.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <div class="footer-wordmark">D-CREATIONS</div>
+        <p style="max-width:40ch">Independent software studio in Montpellier, France. Built in clean-room Rust and Swift — black, white, Overpass, zero trackers.</p>
+        <p class="mono dim" style="font-size:0.8125rem;margin-top:10px">EI Daniel Madac · SIREN 988 794 582 · contact@dcreations.fr</p>
+      </div>
+      <div class="footer-col">
+        <h3>WindMac 7.0</h3>
+        <ul>
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="#settings">All Settings &amp; 28 Macs</a></li>
+          <li><a href="#catalog">Top 60 Games</a></li>
+          <li><a href="tutorial.html">8-Step Tutorial</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Studio &amp; Legal</h3>
+        <ul>
+          <li><a href="https://dcreations.fr">dcreations.fr</a></li>
+          <li><a href="legal.html">Copyright &amp; Clean-Room</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="support.html">Support &amp; FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Copyright © 2026 D-CREATIONS (Daniel Madac). All rights reserved.</span>
+      <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle theme" aria-pressed="false">
+        <svg data-icon-sun viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        <svg data-icon-moon viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <span data-theme-label>Dark</span>
+      </button>
+    </div>
+  </div>
+</footer>
+
+<script src="site.js?v=7.0.2" defer></script>
+<script>
+function setHeroShot(mode) {
+  document.getElementById('hero-shot').src = mode === 'light'
+    ? 'assets/shots/01-command-center-light.png'
+    : 'assets/shots/01-command-center-dark.png';
+  const darkBtn = document.getElementById('btn-dark');
+  const lightBtn = document.getElementById('btn-light');
+  darkBtn.classList.toggle('active', mode === 'dark');
+  darkBtn.setAttribute('aria-pressed', mode === 'dark' ? 'true' : 'false');
+  lightBtn.classList.toggle('active', mode === 'light');
+  lightBtn.setAttribute('aria-pressed', mode === 'light' ? 'true' : 'false');
+}
+
+const i18n = {
+  en: {
+    nav_overview: 'Overview', nav_settings: 'All Settings', nav_workspaces: 'Workspaces',
+    nav_catalog: '60 Games', nav_support: 'Trial & Support', nav_tutorial: 'Tutorial', nav_legal: 'Legal', nav_download: 'Download',
+    pill_universal: 'WindMac 7.0 · Universal Rust Core', pill_trial: '7-day free trial · €9.99 lifetime support', pill_fps: '59.2 FPS at 1440p verified', pill_clean: 'Clean-room · Zero telemetry',
+    hero_title: 'Windows Steam games on Mac. Measured and ready to play.',
+    hero_lead: 'WindMac Studio measures your Apple Silicon or Intel Mac offline, computes clear Retina and MetalFX graphics settings across 5 game engines, and connects Mac, iPhone, iPad, Apple TV, Apple Watch, and CLI from one Rust core.',
+    cta_download: 'Try Free for 7 Days', cta_support: 'Support €9.99 · Lifetime', cta_settings: 'Explore all settings', cta_tutorial: '8-step tutorial',
+    preview_label: 'WindMac Studio 7.0 · macOS 27.2.1 · Apple M2 Pro', theme_dark: 'Dark App', theme_light: 'Light App',
+    kpi1_label: 'Red Dead Redemption 2', kpi1_sub: '2560×1440 · FSR 2 Quality · 0.18% frames over 33.4 ms on M2 Pro 16 GB.',
+    kpi2_label: 'One zero-dependency Rust core', kpi2_sub: 'Universal macOS 13+ (arm64 + x86_64), iPhone, iPad, Apple TV, Watch & CLI.',
+    kpi3_label: 'Calibrated profiles & 5 patchers', kpi3_sub: '20 Apple Silicon + 8 Intel Mac profiles, 184 passing tests, atomic backups.',
+    kpi4_label: 'Tracking or bundled GPL code', kpi4_sub: '100% local-first Rust & Swift by D-CREATIONS. Bilingual EN/FR built in.',
+    set_title: 'All settings — 28 Mac profiles & 5 engine patchers',
+    set_desc: 'Every knob WindMac writes is open, measured, and backed up before touching disk. Pick your Mac below, then inspect the exact config keys patched across RAGE, Unreal Engine 4/5, Creation, RE Engine, Cyberpunk JSON, and CrossOver.',
+    est_title: 'Interactive 28-Mac hardware profile estimator',
+    est_sub: 'Covers all 20 Apple Silicon chips (A18 Pro, M1–M5) and 8 Intel x86_64 Macs with honest backend routing.',
+    est_lbl_chip: 'Mac processor (28 profiles)', est_lbl_ram: 'Unified / system memory', est_lbl_display: 'Display target',
+    est_k_res: 'Target resolution', est_k_up: 'Upscaling', est_k_qual: 'Quality & pacing', est_k_fps: 'Expected pacing',
+    eng_title: 'Multi-engine config presets & bottle environment keys',
+    eng_sub: 'Exact files, keys, and safety guardrails written transactionally with timestamped backups.',
+    btn_copy_preset: 'Copy preset', btn_copy_sha: 'Copy SHA-256', traps_summary: '8 forbidden settings traps WindMac blocks automatically',
+    ws_title: 'Nine workspaces in one native macOS window',
+    ws_desc: 'Select any workspace below to inspect the real 2x Retina build running on Apple M2 Pro (macOS 27.2.1).',
+    bench_title: 'Measured on real hardware, never guessed',
+    bench_desc: "Captured directly from Apple's Metal Performance HUD on Mac14,10 (Apple M2 Pro 19-core GPU, 16 GB unified memory, Liquid Retina XDR 3456×2234 120 Hz).",
+    cat_title: 'Top 60 games on Mac — honest compatibility matrix',
+    cat_desc: 'Search by title, engine (RAGE, Unreal, Creation, RE Engine), graphics API, or filter by native macOS ports, auto-config patchers, and anti-cheat reality.',
+    flt_all: 'All (60)', flt_verified: 'Verified / Ready', flt_native: 'Native macOS', flt_autoconfig: 'Auto-Config', flt_caution: 'Anti-Cheat / Blocked',
+    dc_title: 'Project record — D-CREATIONS transparency standard',
+    dc_desc: 'Every project published on dcreations.fr documents four clear blocks: what inspired it, what Daniel built, why it exists, and how to download and verify it.',
+    blk_orig_title: 'Original & clean-room boundary', blk_orig_link: 'Read full copyright & licensing audit',
+    blk_orig_body: 'WindMac is 100% original commercial Rust + Swift code by D-CREATIONS. It draws naming inspiration from open-source tools like FX Steam Launcher (Apache-2.0) and orchestrates user-installed CrossOver, Apple D3DMetal, Whisky (WhiskyCmd CLI, GPL-3.0), and Sunshine/Moonlight strictly out-of-process — never bundling Windows, Wine, Steam, or GPL code.',
+    blk_ver_title: 'My version — WindMac 7.0 "Rust Universal"',
+    blk_ver_body: 'One zero-dependency Rust core (windmac-core, windmac-ffi with 36 C-ABI exports, windmac-cli) shared across five native SwiftUI shells: Universal macOS 13+ (Apple Silicon & Intel), iPhone 2.0, iPad 2.0, Apple TV 1.0, and Apple Watch 1.0 — with 5 transactional game-config patchers and silent Metal HUD logging.',
+    blk_purp_title: 'Purpose', blk_purp_link: 'Follow the 8-step installation guide',
+    blk_purp_body: 'Playing Windows Steam games on a Mac usually meant guessing obscure XML/INI settings, fighting invisible launcher windows, and hitting 16 GB swap stutter. WindMac replaces trial-and-error with real offline hardware measurement, safe backups, one-click Retina/MetalFX profiles, and clear controls anyone can read.',
+    blk_shells_title: 'Five native Apple shells', blk_shells_link: 'Read zero-telemetry privacy policy',
+    blk_shells_body: 'Launch and tune games on Mac, monitor Now Playing or stop hung titles from Apple Watch, browse your Steam library from Apple TV, or pair iPhone & iPad over private _windmac._tcp with a 6-digit Keychain pairing code and one-tap Moonlight streaming.',
+    kit_title: 'Store & press visual kit', kit_desc: 'High-resolution banners captured from verified 2x Retina macOS builds and live iOS 27.2 simulators.',
+    sup_title: 'Try free for 7 days. Support €9.99 once for lifetime.',
+    sup_desc: 'No subscriptions, no accounts, no tracking. Test WindMac Studio 7.0 on your own Mac for a full week — then unlock lifetime access with a voluntary Stripe contribution (suggested €9.99, minimum €9.99) and your personal unique activation code.',
+    sup_t_title: '7-Day Free Trial', sup_t_badge: 'No card required', sup_t_per: '/ 7 full days',
+    sup_t_lead: 'Download the signed Universal macOS installer and test every workspace with your own games before giving a cent.',
+    sup_t_l1: 'Full offline CPU, unified-memory, and 5-pass Metal GPU benchmark',
+    sup_t_l2: 'All 28 Mac profiles, 5 game-engine auto-patchers, and atomic backups',
+    sup_t_l3: 'Silent Metal HUD FPS & 1% low telemetry + iPhone / iPad / TV / Watch bridge',
+    sup_t_l4: 'Zero account sign-up and zero bytes sent online',
+    sup_t_cta: 'Download 7-Day Trial',
+    sup_l_title: 'Lifetime Support Access', sup_l_badge: '1,000 Unique Founding Codes',
+    sup_l_per: '/ lifetime · pay what you want',
+    sup_l_lead: 'Support independent macOS software by D-CREATIONS via Stripe. Choose €9.99 (or more if you wish) and receive your unique personal Lifetime code by email.',
+    sup_l_l1: 'Unlocks WindMac Studio 7.0 permanently — zero recurring fees',
+    sup_l_l2: 'Personal unique code (WM70-XXXX-XXXX-XXXX) from our 1,000-code pool',
+    sup_l_l3: 'Verified 100% offline via SHA-256 and sealed inside macOS Keychain',
+    sup_l_l4: 'Secure Stripe Checkout · TVA non applicable, art. 293 B du CGI',
+    sup_l_cta: 'Support WindMac — €9.99 on Stripe', sup_l_how: 'How activation works',
+    app_act_title: 'How activation works inside WindMac Studio 7.0',
+    app_act_sub: 'Codes are activated strictly inside the WindMac macOS app — never on a website. After your 7-day free trial ends on your Mac, WindMac locks automatically until you enter your personal WM70-XXXX-XXXX-XXXX code right inside the app window. Re-downloading the DMG preserves your Mac’s hardware trial record automatically.',
+    dl_title: 'Download WindMac Studio 7.0',
+    dl_sub: 'Signed Universal macOS 13+ installer (Apple Silicon M1–M5, A18 Pro & Intel x86_64) by D-CREATIONS. Includes a full 7-day free trial; open the DMG, drag WindMac into Applications, and eject the disk image before launching.',
+    dl_btn0: 'Download WindMac-7.0.dmg', dl_btn_stripe: 'Support €9.99 · Unlock Lifetime', dl_btn1: '8-step install guide', dl_btn2: 'Support & FAQ', dl_btn3: 'Legal & clean-room',
+    dl_foot: 'Signed Developer ID Application: Daniel Madac (B7P7FR67VK). Requires your own CrossOver or Whisky installation and Steam account. WindMac never bundles Windows, Wine, Steam, or game files.'
+  },
+  fr: {
+    nav_overview: 'Aperçu', nav_settings: 'Tous les réglages', nav_workspaces: 'Espaces',
+    nav_catalog: '60 Jeux', nav_support: 'Essai & Soutien', nav_tutorial: 'Tutoriel', nav_legal: 'Mentions', nav_download: 'Télécharger',
+    pill_universal: 'WindMac 7.0 · Cœur Rust Universel', pill_trial: 'Essai gratuit 7 jours · Soutien à vie 9,99 €', pill_fps: '59,2 FPS en 1440p vérifiés', pill_clean: 'Code propre · Zéro suivi',
+    hero_title: 'Vos jeux Steam Windows sur Mac. Mesurés et prêts à jouer.',
+    hero_lead: 'WindMac Studio mesure votre Mac Apple Silicon ou Intel hors ligne, calcule des réglages Retina et MetalFX clairs sur 5 moteurs de jeu, et relie Mac, iPhone, iPad, Apple TV, Apple Watch et CLI depuis un seul cœur Rust.',
+    cta_download: 'Essai gratuit 7 jours', cta_support: 'Soutenir 9,99 € · À vie', cta_settings: 'Voir tous les réglages', cta_tutorial: 'Tutoriel en 8 étapes',
+    preview_label: 'WindMac Studio 7.0 · macOS 27.2.1 · Apple M2 Pro', theme_dark: 'App Sombre', theme_light: 'App Claire',
+    kpi1_label: 'Red Dead Redemption 2', kpi1_sub: '2560×1440 · FSR 2 Qualité · 0,18 % d’images > 33,4 ms sur M2 Pro 16 Go.',
+    kpi2_label: 'Un cœur Rust sans dépendance', kpi2_sub: 'macOS 13+ Universel (arm64 + x86_64), iPhone, iPad, Apple TV, Watch & CLI.',
+    kpi3_label: 'Profils calibrés & 5 patchers', kpi3_sub: '20 profils Apple Silicon + 8 Mac Intel, 184 tests verts, sauvegardes atomiques.',
+    kpi4_label: 'Suivi ou code GPL embarqué', kpi4_sub: '100 % Rust et Swift locaux par D-CREATIONS. Bilingue EN/FR intégré.',
+    set_title: 'Tous les réglages — 28 profils Mac & 5 patchers moteur',
+    set_desc: 'Chaque paramètre écrit par WindMac est transparent, mesuré et sauvegardé avant toute écriture. Choisissez votre Mac ci-dessous puis consultez les clés exactes appliquées pour RAGE, Unreal 4/5, Creation, RE Engine, Cyberpunk JSON et CrossOver.',
+    est_title: 'Estimateur interactif — 28 profils Mac',
+    est_sub: 'Couvre les 20 puces Apple Silicon (A18 Pro, M1–M5) et 8 Mac Intel x86_64 avec routage honnête.',
+    est_lbl_chip: 'Processeur Mac (28 profils)', est_lbl_ram: 'Mémoire unifiée / système', est_lbl_display: 'Écran cible',
+    est_k_res: 'Résolution cible', est_k_up: 'Upscaling', est_k_qual: 'Qualité & cadence', est_k_fps: 'Cadence attendue',
+    eng_title: 'Préréglages multi-moteurs & clés de bottle CrossOver',
+    eng_sub: 'Fichiers, clés et garde-fous exacts écrits de façon atomique avec sauvegarde horodatée.',
+    btn_copy_preset: 'Copier le préréglage', btn_copy_sha: 'Copier SHA-256', traps_summary: '8 pièges de réglages bloqués automatiquement par WindMac',
+    ws_title: 'Neuf espaces dans une fenêtre macOS native',
+    ws_desc: 'Cliquez sur n’importe quel espace pour inspecter la vraie build Retina 2x sur Apple M2 Pro (macOS 27.2.1).',
+    bench_title: 'Mesuré sur matériel réel, jamais inventé',
+    bench_desc: 'Capturé directement depuis Apple Metal Performance HUD sur Mac14,10 (Apple M2 Pro GPU 19 cœurs, 16 Go unifiés, Liquid Retina XDR 3456×2234 120 Hz).',
+    cat_title: 'Top 60 des jeux sur Mac — compatibilité honnête',
+    cat_desc: 'Recherchez par titre, moteur (RAGE, Unreal, Creation, RE Engine), API graphique, portage macOS natif, auto-config ou anti-triche.',
+    flt_all: 'Tous (60)', flt_verified: 'Vérifiés / Prêts', flt_native: 'macOS Natif', flt_autoconfig: 'Auto-Config', flt_caution: 'Anti-Triche / Bloqués',
+    dc_title: 'Fiche projet — Standard de transparence D-CREATIONS',
+    dc_desc: 'Chaque projet sur dcreations.fr présente quatre blocs clairs : origine, ma version, objectif et téléchargement vérifié.',
+    blk_orig_title: 'Origine & frontière clean-room', blk_orig_link: 'Lire l’audit juridique et licences complet',
+    blk_orig_body: 'WindMac est un logiciel commercial 100 % original en Rust + Swift signé D-CREATIONS. Il s’inspire de conventions de nommage comme FX Steam Launcher (Apache-2.0) et orchestre hors processus vos installations CrossOver, Apple D3DMetal, Whisky (WhiskyCmd CLI, GPL-3.0) et Sunshine/Moonlight — sans jamais embarquer Windows, Wine, Steam ou de code GPL.',
+    blk_ver_title: 'Ma version — WindMac 7.0 « Rust Universal »',
+    blk_ver_body: 'Un cœur Rust sans dépendance externe (windmac-core, windmac-ffi avec 36 exports C-ABI, windmac-cli) partagé par cinq apps SwiftUI natives : macOS 13+ Universel (Apple Silicon & Intel), iPhone 2.0, iPad 2.0, Apple TV 1.0 et Apple Watch 1.0 — avec 5 patchers de config atomiques et télémétrie Metal HUD silencieuse.',
+    blk_purp_title: 'Objectif', blk_purp_link: 'Suivre le guide d’installation en 8 étapes',
+    blk_purp_body: 'Jouer aux jeux Steam Windows sur Mac signifiait deviner des clés XML/INI obscures, chercher des fenêtres cachées et subir le swap mémoire sur 16 Go. WindMac remplace les essais au hasard par de vraies mesures locales, des sauvegardes automatiques et des profils Retina/MetalFX en un clic.',
+    blk_shells_title: 'Cinq apps Apple natives', blk_shells_link: 'Lire la politique zéro télémétrie',
+    blk_shells_body: 'Lancez et optimisez vos jeux sur Mac, surveillez la session ou arrêtez un jeu bloqué depuis Apple Watch, parcourez Steam sur Apple TV ou jumelez iPhone et iPad via _windmac._tcp privé avec code Trousseau à 6 chiffres et streaming Moonlight en un geste.',
+    kit_title: 'Kit visuel Store & Presse', kit_desc: 'Bannières haute résolution issues de vraies captures Retina 2x macOS et simulateurs iOS 27.2.',
+    sup_title: 'Essayez gratuitement 7 jours. Soutenez 9,99 € une fois à vie.',
+    sup_desc: 'Sans abonnement, sans compte, sans traceur. Testez WindMac Studio 7.0 sur votre Mac pendant 7 jours complets, puis débloquez l’accès à vie par une contribution volontaire via Stripe (9,99 € conseillés, minimum 9,99 €) et votre code personnel unique.',
+    sup_t_title: 'Essai gratuit 7 jours', sup_t_badge: 'Sans carte bancaire', sup_t_per: '/ 7 jours complets',
+    sup_t_lead: 'Téléchargez l’installateur macOS Universel signé et testez chaque espace avec vos propres jeux avant de contribuer.',
+    sup_t_l1: 'Benchmark local complet CPU, mémoire unifiée et GPU Metal en 5 passes',
+    sup_t_l2: 'Les 28 profils Mac, les 5 patchers moteurs et les sauvegardes atomiques',
+    sup_t_l3: 'Télémétrie Metal HUD silencieuse (FPS et 1 % low) + pont iPhone / iPad / TV / Watch',
+    sup_t_l4: 'Aucun compte requis et zéro octet envoyé en ligne',
+    sup_t_cta: 'Télécharger l’essai 7 jours',
+    sup_l_title: 'Accès à vie · Soutien', sup_l_badge: '1 000 codes fondateurs uniques',
+    sup_l_per: '/ à vie · prix libre',
+    sup_l_lead: 'Soutenez le logiciel macOS indépendant de D-CREATIONS via Stripe. Choisissez 9,99 € (ou plus si vous le souhaitez) et recevez votre code personnel à vie par e-mail.',
+    sup_l_l1: 'Débloque WindMac Studio 7.0 à vie — aucun renouvellement',
+    sup_l_l2: 'Code personnel unique (WM70-XXXX-XXXX-XXXX) parmi nos 1 000 codes',
+    sup_l_l3: 'Vérifié 100 % hors ligne par SHA-256 et scellé dans le Trousseau macOS',
+    sup_l_l4: 'Paiement sécurisé Stripe · TVA non applicable, art. 293 B du CGI',
+    sup_l_cta: 'Soutenir WindMac — 9,99 € sur Stripe', sup_l_how: 'Comment activer le code',
+    app_act_title: 'Comment fonctionne l’activation dans WindMac Studio 7.0',
+    app_act_sub: 'L’activation se fait uniquement dans l’app macOS WindMac — jamais sur un site web. Après les 7 jours d’essai sur votre Mac, WindMac se verrouille automatiquement jusqu’à la saisie de votre code personnel WM70-XXXX-XXXX-XXXX dans l’application. Retélécharger le DMG conserve automatiquement l’historique d’essai lié au matériel de votre Mac.',
+    dl_title: 'Télécharger WindMac Studio 7.0',
+    dl_sub: 'Installateur macOS 13+ Universel signé (Apple Silicon M1–M5, A18 Pro & Intel x86_64) par D-CREATIONS. Essai gratuit 7 jours inclus : ouvrez le DMG, glissez WindMac dans Applications puis éjectez l’image disque.',
+    dl_btn0: 'Télécharger WindMac-7.0.dmg', dl_btn_stripe: 'Soutenir 9,99 € · Débloquer à vie', dl_btn1: 'Guide en 8 étapes', dl_btn2: 'Support & FAQ', dl_btn3: 'Mentions & clean-room',
+    dl_foot: 'Signé Developer ID Application : Daniel Madac (B7P7FR67VK). Nécessite votre propre installation CrossOver ou Whisky et un compte Steam. WindMac ne fournit ni Windows, ni Wine, ni Steam, ni fichiers de jeu.'
+  }
+};
+
+let currentLang = 'en';
+function setLang(lang) {
+  currentLang = lang === 'fr' ? 'fr' : 'en';
+  try { localStorage.setItem('windmac_lang', currentLang); } catch (e) {}
+  document.documentElement.lang = currentLang;
+  const lb = document.querySelector('#lang-btn [data-btn-label]') || document.getElementById('lang-btn');
+  if (lb) lb.textContent = currentLang === 'fr' ? 'English' : 'Français';
+  const dict = i18n[currentLang];
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const k = el.getAttribute('data-i18n');
+    if (dict[k]) el.textContent = dict[k];
+  });
+  document.getElementById('hero-title').textContent = dict.hero_title;
+  document.getElementById('cat-search').placeholder = currentLang === 'fr'
+    ? 'Rechercher parmi 60 jeux (Cyberpunk, Unreal, Natif, DX12, Anti-Triche)…'
+    : 'Search 60 games (Cyberpunk, Unreal, Native, DX12, Anti-Cheat)…';
+  document.querySelectorAll('[data-theme-label]').forEach(l => {
+    const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+    l.textContent = isDark ? (currentLang === 'fr' ? 'Clair' : 'Light') : (currentLang === 'fr' ? 'Sombre' : 'Dark');
+  });
+  if (typeof window.dcSyncBackTop === 'function') window.dcSyncBackTop();
+  updateEstimator();
+  renderCatalog();
+}
+function toggleLang() { setLang(currentLang === 'fr' ? 'en' : 'fr'); }
+
+/* 5-Engine Settings & CrossOver Bottle Presets */
+const enginePresets = [
+  {
+    id: 'rage', label: 'RAGE (RDR2)',
+    name: 'RAGE Engine — Red Dead Redemption 2 (SettingsPatcher)',
+    path: 'users/{USER}/Documents/Rockstar Games/Red Dead Redemption 2/Settings/system.xml',
+    guard: 'windowed=2 (Borderless) · vSync=0 · DX12 required',
+    code: `<!-- Calibrated 16 GB M2 Pro High Preset (59.2 FPS avg · 31.6 1% low) -->
+<API>kSettingAPI_DX12</API>
+<windowed value="2" />               <!-- Borderless (0 crashes CrossOver!) -->
+<vSync value="0" />                  <!-- Metal / ProMotion handles pacing -->
+<screenWidth value="2560" />
+<screenHeight value="1440" />
+<fsr2Index value="1" />              <!-- 1=Quality · 2=Balanced · 3=Performance -->
+<textureQuality>kSettingLevel_Medium</textureQuality>  <!-- Ultra on 24 GB+ only -->
+<shadowQuality>kSettingLevel_Low</shadowQuality>
+<grassLod value="1.000000" />        <!-- 0.50 (8 GB) · 1.00 (16 GB) · 1.50 (24 GB+) -->`
+  },
+  {
+    id: 'unreal', label: 'Unreal 4 / 5',
+    name: 'Unreal Engine 4 & 5 — MultiEngineSettingsPatcher.patchUnrealINI',
+    path: 'users/{USER}/AppData/Local/<Game>/Saved/Config/Windows/GameUserSettings.ini',
+    guard: 'FullscreenMode=1 · bUseVSync=False · sg.TextureQuality ≤ 2 on ≤16 GB',
+    code: `[/Script/Engine.GameUserSettings]
+FullscreenMode=1                     ; Borderless Windowed (never exclusive)
+bUseVSync=False
+ResolutionSizeX=2560
+ResolutionSizeY=1440
+sg.ResolutionQuality=67              ; 50 (8 GB) · 67 (16–24 GB+)
+sg.TextureQuality=2                  ; Guardrail: capped ≤2 on ≤16 GB · 3 on 24 GB+
+sg.ShadowQuality=2
+sg.GlobalIlluminationQuality=2
+sg.FoliageQuality=2
+sg.EffectsQuality=2`
+  },
+  {
+    id: 'creation', label: 'Creation Engine',
+    name: 'Creation Engine (Starfield, Skyrim SE, Fallout 4) — patchCreationINI',
+    path: 'users/{USER}/Documents/My Games/<Title>/<Title>Prefs.ini',
+    guard: 'bFull Screen=0 · bBorderless=1 · iVSyncPresentInterval=0',
+    code: `[Display]
+bFull Screen=0
+bBorderless=1
+iVSyncPresentInterval=0
+iSize W=2560
+iSize H=1440`
+  },
+  {
+    id: 're', label: 'RE Engine',
+    name: 'Capcom RE Engine (DD2, MH Wilds/Rise, SF6, RE4) — patchREEngineINI',
+    path: '<game>/config.ini  (or local_config.ini)',
+    guard: 'WindowMode=Borderless · FullScreenMode=False · VSync=False',
+    code: `[Render]
+FullScreenMode=False
+WindowMode=Borderless
+VSync=False
+Resolution=2560x1440
+RefreshRate=120.00Hz`
+  },
+  {
+    id: 'cdpr', label: 'Cyberpunk JSON',
+    name: 'CDPR REDengine 4 (Cyberpunk 2077) — patchCyberpunkJSON',
+    path: 'users/{USER}/AppData/Local/CD Projekt Red/Cyberpunk 2077/UserSettings.json',
+    guard: 'Borderless Windowed · VSync=false · atomic JSON rewrite',
+    code: `{
+  "Resolution": "2560x1440",
+  "WindowMode": "Borderless Windowed",
+  "VSync": false
+}`
+  },
+  {
+    id: 'bottle', label: 'CrossOver / Intel',
+    name: 'CrossOver 26 Bottle Environment — Apple Silicon vs Intel x86_64',
+    path: '~/Library/Application Support/CrossOver/Bottles/<Bottle>/cxbottle.conf',
+    guard: 'Apple Silicon: D3DMetal + MetalFX · Intel: DXVK (no D3DMetal)',
+    code: `# Apple Silicon (arm64 — CrossOver 26 D3DMetal + MetalFX + Silent HUD)
+"MTL_HUD_ENABLED" = "0"              # Overlay hidden cleanly by default
+"MTL_HUD_LOG_ENABLED" = "1"          # Silent FPS & 1% low telemetry always on
+"D3DM_ENABLE_METALFX" = "1"          # Routes in-game DLSS → MetalFX Temporal
+"D3DM_MTL4" = "1"                    # Metal 4 D3DMetal pipeline
+"WINEMSYNC" = "1"
+"WINEESYNC" = "0"
+
+# DX11 (DXMT) optional pacing
+"DXMT_CONFIG" = "d3d11.preferredMaxFrameRate=120;"
+
+# Intel Macs (x86_64 — macOS 13+): D3DMetal/MetalFX flags are skipped automatically
+# Native x86_64 Wine + DXVK (MoltenVK) / WineD3D (zero Rosetta 2 needed)`
+  }
+];
+
+const engineTabBar = document.getElementById('engine-tabs');
+function selectEngine(idx) {
+  const e = enginePresets[idx];
+  document.querySelectorAll('#engine-tabs .tab-btn').forEach((b, i) => {
+    b.classList.toggle('active', i === idx);
+    b.setAttribute('aria-selected', i === idx ? 'true' : 'false');
+  });
+  document.getElementById('engine-name').textContent = e.name;
+  document.getElementById('engine-path').textContent = e.path;
+  document.getElementById('engine-guard').textContent = e.guard;
+  document.getElementById('engine-code').textContent = e.code;
+}
+enginePresets.forEach((e, idx) => {
+  const b = document.createElement('button');
+  b.type = 'button';
+  b.className = 'tab-btn';
+  b.setAttribute('role', 'tab');
+  b.textContent = e.label;
+  b.onclick = () => selectEngine(idx);
+  engineTabBar.appendChild(b);
+});
+selectEngine(0);
+
+/* 9 Studio Workspaces */
+const workspaces = [
+  { label: 'Command Center', title: 'Command Center — Picture Engine & Quick Launch', desc: 'Hero game banner, 4 Apple Silicon Picture Modes, signed-in Steam status, hardware KPI cards, and Quick Launch shelf.', img: 'assets/shots/01-command-center-dark.png' },
+  { label: 'Game Library', title: 'Game Library & Live Profile Diff Inspector', desc: 'Multi-library Steam discovery via libraryfolders.vdf, engine routing (D3DMetal / DXMT / DXVK), Steam Cloud Sentinel, per-game overrides, and live diffs.', img: 'assets/shots/02-library-inspector.png' },
+  { label: 'Steam Store (60)', title: 'Built-In 60-Game Apple Silicon Steam Store Catalog', desc: 'Search 60 curated titles with Verified, Native macOS, and Anti-Cheat badges — trigger Install via Steam or Optimize & Play directly.', img: 'assets/shots/02b-steam-store-catalog.png' },
+  { label: 'Benchmark Lab', title: 'Offline Hardware Profiler & 5-Pass Metal Chart', desc: 'Measures CPU integer/float, unified memory bandwidth, and 5 timed Metal GPU passes after 2 warm-ups, explaining every chosen value in plain words.', img: 'assets/shots/03-benchmark-lab.png' },
+  { label: 'Engines & Bottles', title: 'CrossOver, MetalFX, Metal 4 & Bottle Inspector', desc: 'Live cxbottle.conf switches for MetalFX Temporal Upscaling, Metal 4, DXMT spatial scaling, silent HUD logging, Whisky & Apple GPTK import.', img: 'assets/shots/04-engines-bottles.png' },
+  { label: 'Performance', title: 'Silent Metal HUD Telemetry & Frame-Time Charts', desc: 'Graphs average FPS, median, 1% low, 0.1% low, and frame pacing buckets automatically after each play session with the HUD hidden.', img: 'assets/shots/05-performance-telemetry.png' },
+  { label: 'iPhone & Streaming', title: 'Bonjour Zero-Typing Bridge & Sunshine / Moonlight', desc: 'Advertises _windmac._tcp over private Wi-Fi & Tailscale behind a 6-digit lockout pairing code with one-click Sunshine streaming setup.', img: 'assets/shots/06-iphone-streaming.png' },
+  { label: 'Controllers', title: 'Controllers, macOS Game Mode & Input Deck', desc: 'Live GameController monitor separating direct CrossOver HID passthrough from SteamOS micro-VM virtual gamepad preferences.', img: 'assets/shots/07-controllers-input.png' },
+  { label: 'Diagnostics', title: 'Transactional Self-Test & Live Log Recovery', desc: 'Built-in sandbox self-test runner, one-click settings backup restore, clipboard diagnostic bundle, and searchable launch log viewer.', img: 'assets/shots/08-diagnostics-selftest.png' }
+];
+const wsTabs = document.getElementById('ws-tabs');
+workspaces.forEach((ws, idx) => {
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'tab-btn' + (idx === 1 ? ' active' : '');
+  btn.setAttribute('role', 'tab');
+  btn.setAttribute('aria-selected', idx === 1 ? 'true' : 'false');
+  btn.textContent = ws.label;
+  btn.onclick = () => {
+    document.querySelectorAll('#ws-tabs .tab-btn').forEach((b, i) => {
+      b.classList.toggle('active', i === idx);
+      b.setAttribute('aria-selected', i === idx ? 'true' : 'false');
+    });
+    document.getElementById('ws-img').src = ws.img;
+    document.getElementById('ws-title').textContent = ws.title;
+    document.getElementById('ws-desc').textContent = ws.desc;
+  };
+  wsTabs.appendChild(btn);
+});
+
+/* 28-Mac Estimator Matrix */
+const chipTiers = {
+  a18pro:       { score: 1, mesh: true,  m4: false, intel: false, fps: '28–38 FPS (1080p)' },
+  m1:           { score: 1, mesh: false, m4: false, intel: false, fps: '30–40 FPS (RDR2)' },
+  m1pro:        { score: 3, mesh: false, m4: false, intel: false, fps: '45–55 FPS (RDR2)' },
+  m1max:        { score: 5, mesh: false, m4: false, intel: false, fps: '65–80 FPS (RDR2)' },
+  m1ultra:      { score: 6, mesh: false, m4: false, intel: false, fps: '80–100 FPS (RDR2)' },
+  m2:           { score: 2, mesh: false, m4: false, intel: false, fps: '38–48 FPS (RDR2)' },
+  m2pro:        { score: 4, mesh: false, m4: false, intel: false, fps: '55–60 FPS (RDR2)' },
+  m2max:        { score: 6, mesh: false, m4: false, intel: false, fps: '75–95 FPS (RDR2)' },
+  m2ultra:      { score: 7, mesh: false, m4: false, intel: false, fps: '95–115 FPS (RDR2)' },
+  m3:           { score: 2, mesh: true,  m4: false, intel: false, fps: '42–52 FPS (RDR2)' },
+  m3pro:        { score: 4, mesh: true,  m4: false, intel: false, fps: '58–65 FPS (RDR2)' },
+  m3max:        { score: 6, mesh: true,  m4: false, intel: false, fps: '85–110 FPS (RDR2)' },
+  m3ultra:      { score: 7, mesh: true,  m4: false, intel: false, fps: '105–120 FPS (RDR2)' },
+  m4:           { score: 3, mesh: true,  m4: false, intel: false, fps: '48–58 FPS (RDR2)' },
+  m4pro:        { score: 5, mesh: true,  m4: false, intel: false, fps: '65–80 FPS (RDR2)' },
+  m4max:        { score: 7, mesh: true,  m4: false, intel: false, fps: '95–120 FPS (RDR2)' },
+  m5:           { score: 4, mesh: true,  m4: true,  intel: false, fps: '55–68 FPS (RDR2)' },
+  m5pro:        { score: 6, mesh: true,  m4: true,  intel: false, fps: '75–95 FPS (RDR2)' },
+  m5max:        { score: 7, mesh: true,  m4: true,  intel: false, fps: '105–120 FPS (RDR2)' },
+  m5ultra:      { score: 7, mesh: true,  m4: true,  intel: false, fps: '120 FPS Locked' },
+  intel_igpu:   { score: 1, mesh: false, m4: false, intel: true,  fps: '25–35 FPS (DX11)' },
+  intel_580:    { score: 2, mesh: false, m4: false, intel: true,  fps: '40–55 FPS (DXVK)' },
+  intel_5500m:  { score: 2, mesh: false, m4: false, intel: true,  fps: '38–52 FPS (DXVK)' },
+  intel_5600m:  { score: 3, mesh: false, m4: false, intel: true,  fps: '50–65 FPS (DXVK)' },
+  intel_5700xt: { score: 4, mesh: false, m4: false, intel: true,  fps: '60–80 FPS (DXVK)' },
+  intel_vega:   { score: 4, mesh: false, m4: false, intel: true,  fps: '60–85 FPS (DXVK)' }
+};
+
+function updateEstimator() {
+  const chipKey = document.getElementById('est-chip').value;
+  const ram = parseInt(document.getElementById('est-ram').value, 10);
+  const display = document.getElementById('est-display').value;
+  const spec = chipTiers[chipKey] || chipTiers.m2pro;
+  const fr = currentLang === 'fr';
+
+  let res = '1920 × 1080', up = 'FSR 2 Balanced', qual = 'Medium', hz = display === '60' ? '60 Hz' : '120 Hz';
+  if (spec.score >= 6 && ram >= 24) {
+    res = display === '4k' ? '3840 × 2160' : '3456 × 2234'; up = 'MetalFX / FSR 2 Quality'; qual = 'Ultra';
+  } else if (spec.score >= 5 && ram >= 24) {
+    res = display === '4k' ? '3024 × 1964' : '2560 × 1440'; up = 'MetalFX / FSR 2 Quality'; qual = 'Max';
+  } else if (spec.score >= 4 && ram >= 16) {
+    res = '2560 × 1440'; up = 'FSR 2 / MetalFX Quality'; qual = 'High';
+  } else if (spec.score >= 2 && ram >= 16) {
+    res = '1920 × 1080'; up = 'FSR 2 Quality'; qual = 'High';
+  } else {
+    res = '1920 × 1080'; up = 'FSR 2 Performance'; qual = ram <= 8 ? 'Low' : 'Medium'; hz = '60 Hz';
+  }
+
+  document.getElementById('est-res').textContent = res;
+  document.getElementById('est-up').textContent = spec.intel ? up.replace('MetalFX / ', '').replace(' / MetalFX', '') : up;
+  document.getElementById('est-qual').textContent = `${qual} · ${hz}`;
+  document.getElementById('est-fps').textContent = spec.fps;
+  document.getElementById('est-backend').textContent = spec.intel
+    ? 'Intel x86_64 Wine + DXVK (MoltenVK)'
+    : (spec.m4 ? 'D3DMetal + Metal 4 + MetalFX' : (spec.mesh ? 'D3DMetal + MetalFX + Mesh Shaders' : 'D3DMetal + MetalFX + Metal 4'));
+
+  const guard = document.getElementById('est-guardrail');
+  const adv = document.getElementById('est-advice');
+  if (spec.intel) {
+    guard.textContent = fr ? 'Mode Intel x86_64 natif' : 'Intel x86_64 Native Mode';
+    adv.textContent = fr
+      ? 'Mac Intel détecté : WindMac saute automatiquement D3DMetal/MetalFX (réservés à Apple Silicon) et route les jeux via Wine x86_64 natif + DXVK. Boot Camp reste conseillé pour les titres DX12 récents.'
+      : 'Intel Mac detected: WindMac skips Apple Silicon-only D3DMetal/MetalFX flags and routes games cleanly through native x86_64 Wine + DXVK. Boot Camp remains advised for heavy DX12 or anti-cheat titles.';
+  } else if (ram <= 8) {
+    guard.textContent = fr ? 'Garde-fou 8 Go strict' : '8 GB Strict Swap Guard';
+    adv.textContent = fr
+      ? 'Mémoire unifiée 8 Go : WindMac verrouille en 1080p + FSR 2 Performance (textures Low) pour éviter le swap macOS sur les titres DX12 lourds.'
+      : '8 GB Unified Memory: WindMac locks 1080p + FSR 2 Performance and caps texture budgets strictly to prevent memory swap pauses on heavy DX12 games.';
+  } else if (ram <= 16) {
+    guard.textContent = fr ? 'Garde-fou ≤16 Go actif' : '≤16 GB Guardrail Active';
+    adv.textContent = fr
+      ? 'Mémoire unifiée 16 Go : WindMac plafonne les textures AAA/Unreal sous le seuil de swap (~13,7 Go) tout en gardant un 1440p Retina très net.'
+      : '≤16 GB unified-memory guardrail active: caps AAA/Unreal texture pools cleanly under the ~13.7 GB swap cliff while holding crisp 1440p Retina detail.';
+  } else {
+    guard.textContent = fr ? 'Marge 24 Go+ libre' : '24 GB+ High/Ultra Headroom';
+    adv.textContent = fr
+      ? '24 Go+ unifiés : WindMac débloque les textures Max/Ultra, les shaders maillés et le rendu pleine dalle Retina sur les jeux AAA lourds.'
+      : '24 GB+ unified memory headroom: unlocks Max/Ultra textures, Mesh Shaders, and full-panel Retina rendering on heavy titles like Monster Hunter Wilds and Alan Wake 2.';
+  }
+}
+['est-chip', 'est-ram', 'est-display'].forEach(id => document.getElementById(id).addEventListener('change', updateEstimator));
+
+/* Full 60-Game Compatibility Matrix */
+const catalogGames = [{"steamAppID":1174180,"title":"Red Dead Redemption 2","engine":"RAGE","api":"DX12","recommendedBackend":"D3DMetal","configFormat":"rdr2XML","minRamGiB":16,"nativeMacOS":false,"status":"verified-local"},{"steamAppID":1091500,"title":"Cyberpunk 2077","engine":"REDengine 4","api":"DX12","recommendedBackend":"D3DMetal","configFormat":"jsonConfig","minRamGiB":16,"nativeMacOS":false,"status":"supported"},{"steamAppID":292030,"title":"The Witcher 3: Wild Hunt","engine":"REDengine 3","api":"DX12/DX11","recommendedBackend":"D3DMetal-or-DXMT","configFormat":"ini","minRamGiB":16,"nativeMacOS":false,"status":"supported"},{"steamAppID":1245620,"title":"ELDEN RING","engine":"FromSoftware","api":"DX12","recommendedBackend":"D3DMetal","configFormat":"xml","minRamGiB":16,"nativeMacOS":false,"status":"supported"},{"steamAppID":271590,"title":"Grand Theft Auto V (Legacy)","engine":"RAGE","api":"DX11","recommendedBackend":"DXMT","configFormat":"xml","minRamGiB":8,"nativeMacOS":false,"status":"story-supported"},{"steamAppID":3240220,"title":"Grand Theft Auto V (Enhanced)","engine":"RAGE","api":"DX12","recommendedBackend":"D3DMetal","configFormat":"xml","minRamGiB":16,"nativeMacOS":false,"status":"story-supported"},{"steamAppID":1086940,"title":"Baldur's Gate 3","engine":"Divinity 4.0","api":"Native-Metal/DX11","recommendedBackend":"Native-macOS","configFormat":"xml","minRamGiB":16,"nativeMacOS":true,"status":"native-preferred"},{"steamAppID":990080,"title":"Hogwarts Legacy","engine":"Unreal Engine 4","api":"DX12","recommendedBackend":"D3DMetal","configFormat":"unrealINI","minRamGiB":16,"nativeMacOS":false,"status":"supported"},{"steamAppID":1716740,"title":"Starfield","engine":"Creation Engine 2","api":"DX12","recommendedBackend":"D3DMetal","configFormat":"creationINI","minRamGiB":16,"nativeMacOS":false,"status":"supported"},{"steamAppID":2358720,"title":"Black Myth: Wukong","engine":"Unreal Engine 5","api":"DX12","recommendedBackend":"D3DMetal","configFormat":"unrealINI","minRamGiB":16,"nativeMacOS":false,"status":"supported"},{"steamAppID":2322010,"title":"God of War Ragnarök","engine":"Santa Monica","api":"DX12","recommendedBackend":"D3DMetal","configFormat":"ini","minRamGiB":16,"nativeMacOS":false,"status":"supported"},{"steamAppID":1817070,"title":"Marvel's Spider-Man Remastered","engine":"Insomniac","api":"DX12","recommendedBackend":"D3DMetal","configFormat":"windowsRegistry","minRamGiB":16,"nativeMacOS":false,"status":"supported"},{"steamAppID":2215430,"title":"Ghost of Tsushima Director's Cut","engine":"Sucker Punch","api":"DX12","recommendedBackend":"D3DMetal","configFormat":"binary","minRamGiB":16,"nativeMacOS":false,"status":"supported"},{"steamAppID":2420110,"title":"Horizon Forbidden West Complete Edition","engine":"Decima","api":"DX12","recommendedBackend":"D3DMetal","configFormat":"windowsRegistry","minRamGiB":16,"nativeMacOS":false,"status":"supported"},{"steamAppID":2561580,"title":"Horizon Zero Dawn Remastered","engine":"Decima","api":"DX12","recommendedBackend":"D3DMetal","configFormat":"windowsRegistry","minRamGiB":16,"nativeMacOS":false,"status":"supported"},{"steamAppID":1888930,"title":"The Last of Us Part I","engine":"Naughty Dog","api":"DX12","recommendedBackend":"D3DMetal","configFormat":"cfg","minRamGiB":16,"nativeMacOS":false,"status":"supported"},{"steamAppID":814380,"title":"Sekiro: Shadows Die Twice","engine":"FromSoftware","api":"DX11","recommendedBackend":"DXMT","configFormat":"xml","minRamGiB":8,"nativeMacOS":false,"status":"supported"},{"steamAppID":1888160,"title":"Armored Core VI: Fires of Rubicon","engine":"FromSoftware","api":"DX12","recommendedBackend":"D3DMetal","configFormat":"xml","minRamGiB":16,"nativeMacOS":false,"status":"supported"},{"steamAppID":1627720,"title":"Lies of P","engine":"Unreal Engine 4","api":"Native-Metal/DX12","recommendedBackend":"Native-macOS","configFormat":"unrealINI","minRamGiB":16,"nativeMacOS":true,"status":"native-preferred"},{"steamAppID":2054970,"title":"Dragon's Dogma 2","engine":"RE Engine","api":"DX12","recommendedBackend":"D3DMetal","configFormat":"reEngineINI","minRamGiB":16,"nativeMacOS":false,"status":"supported"},{"steamAppID":2246340,"title":"Monster Hunter Wilds","engine":"RE Engine","api":"DX12","recommendedBackend":"D3DMetal","configFormat":"reEngineINI","minRamGiB":24,"nativeMacOS":false,"status":"heavy-24gb-advised"},{"steamAppID":1446780,"title":"Monster Hunter Rise","engine":"RE Engine","api":"DX12/DX11","recommendedBackend":"D3DMetal-or-DXMT","configFormat":"reEngineINI","minRamGiB":16,"nativeMacOS":false,"status":"supported"},{"steamAppID":2050650,"title":"Resident Evil 4 (Remake)","engine":"RE Engine","api":"Native-Metal/DX12","recommendedBackend":"Native-macOS","configFormat":"reEngineINI","minRamGiB":16,"nativeMacOS":true,"status":"native-preferred"},{"steamAppID":1196590,"title":"Resident Evil Village","engine":"RE Engine","api":"Native-Metal/DX12","recommendedBackend":"Native-macOS","configFormat":"reEngineINI","minRamGiB":8,"nativeMacOS":true,"status":"native-preferred"},{"steamAppID":1903340,"title":"Clair Obscur: Expedition 33","engine":"Unreal Engine 5","api":"DX12","recommendedBackend":"D3DMetal","configFormat":"unrealINI","minRamGiB":16,"nativeMacOS":false,"status":"supported"},{"steamAppID":1771300,"title":"Kingdom Come: Deliverance II","engine":"CryEngine","api":"DX12","recommendedBackend":"D3DMetal","configFormat":"cfg","minRamGiB":16,"nativeMacOS":false,"status":"supported"},{"steamAppID":2183900,"title":"Warhammer 40,000: Space Marine 2","engine":"Swarm Engine","api":"DX12","recommendedBackend":"D3DMetal","configFormat":"cfg","minRamGiB":16,"nativeMacOS":false,"status":"caution-anticheat"},{"steamAppID":2124490,"title":"Silent Hill 2 (Remake)","engine":"Unreal Engine 5","api":"DX12","recommendedBackend":"D3DMetal","configFormat":"unrealINI","minRamGiB":16,"nativeMacOS":false,"status":"supported"},{"steamAppID":2909400,"title":"Final Fantasy VII Rebirth","engine":"Unreal Engine 4","api":"DX12","recommendedBackend":"D3DMetal","configFormat":"unrealINI","minRamGiB":16,"nativeMacOS":false,"status":"m3-mesh-shaders-advised"},{"steamAppID":870780,"title":"Control Ultimate Edition","engine":"Northlight","api":"Native-Metal/DX12/DX11","recommendedBackend":"Native-macOS","configFormat":"jsonConfig","minRamGiB":16,"nativeMacOS":true,"status":"native-preferred"},{"steamAppID":null,"title":"Alan Wake 2","engine":"Northlight","api":"DX12","recommendedBackend":"D3DMetal","configFormat":"jsonConfig","minRamGiB":24,"nativeMacOS":false,"status":"m3-mesh-shaders-advised"},{"steamAppID":377160,"title":"Fallout 4","engine":"Creation Engine","api":"DX11","recommendedBackend":"DXMT","configFormat":"creationINI","minRamGiB":8,"nativeMacOS":false,"status":"supported"},{"steamAppID":489830,"title":"The Elder Scrolls V: Skyrim Special Edition","engine":"Creation Engine","api":"DX11","recommendedBackend":"DXMT","configFormat":"creationINI","minRamGiB":8,"nativeMacOS":false,"status":"supported"},{"steamAppID":1623730,"title":"Palworld","engine":"Unreal Engine 5","api":"Native-Metal/DX12","recommendedBackend":"Native-macOS","configFormat":"unrealINI","minRamGiB":16,"nativeMacOS":true,"status":"native-preferred"},{"steamAppID":553850,"title":"Helldivers 2","engine":"Bitsquid / Stingray","api":"DX12","recommendedBackend":"D3DMetal","configFormat":"cfg","minRamGiB":16,"nativeMacOS":false,"status":"caution-anticheat"},{"steamAppID":275850,"title":"No Man's Sky","engine":"Custom","api":"Native-Metal/Vulkan","recommendedBackend":"Native-macOS","configFormat":"xml","minRamGiB":8,"nativeMacOS":true,"status":"native-preferred"},{"steamAppID":1364780,"title":"Street Fighter 6","engine":"RE Engine","api":"DX12","recommendedBackend":"D3DMetal","configFormat":"reEngineINI","minRamGiB":16,"nativeMacOS":false,"status":"supported"},{"steamAppID":1778820,"title":"Tekken 8","engine":"Unreal Engine 5","api":"DX12","recommendedBackend":"D3DMetal","configFormat":"unrealINI","minRamGiB":16,"nativeMacOS":false,"status":"supported"},{"steamAppID":813780,"title":"Age of Empires II: Definitive Edition","engine":"Genie","api":"DX11","recommendedBackend":"DXMT","configFormat":"none","minRamGiB":8,"nativeMacOS":false,"status":"supported"},{"steamAppID":1466860,"title":"Age of Empires IV: Anniversary Edition","engine":"Essence","api":"DX12","recommendedBackend":"D3DMetal","configFormat":"none","minRamGiB":16,"nativeMacOS":false,"status":"supported"},{"steamAppID":1284210,"title":"Guild Wars 2","engine":"Custom","api":"DX11","recommendedBackend":"DXMT","configFormat":"xml","minRamGiB":8,"nativeMacOS":false,"status":"supported"},{"steamAppID":39210,"title":"Final Fantasy XIV Online","engine":"Crystal Tools","api":"DX11","recommendedBackend":"DXMT","configFormat":"cfg","minRamGiB":8,"nativeMacOS":false,"status":"supported"},{"steamAppID":1687950,"title":"Persona 5 Royal","engine":"Custom","api":"DX11","recommendedBackend":"DXMT","configFormat":"none","minRamGiB":8,"nativeMacOS":false,"status":"supported"},{"steamAppID":1145350,"title":"Hades II","engine":"Supergiant","api":"Native-Metal/DX11","recommendedBackend":"Native-macOS","configFormat":"none","minRamGiB":8,"nativeMacOS":true,"status":"native-preferred"},{"steamAppID":894020,"title":"Death's Door","engine":"Unity","api":"DX11","recommendedBackend":"DXMT","configFormat":"none","minRamGiB":8,"nativeMacOS":false,"status":"supported"},{"steamAppID":753640,"title":"Outer Wilds","engine":"Unity","api":"DX11","recommendedBackend":"DXMT","configFormat":"none","minRamGiB":8,"nativeMacOS":false,"status":"supported"},{"steamAppID":367520,"title":"Hollow Knight","engine":"Unity","api":"Native/DX11","recommendedBackend":"Native-macOS","configFormat":"ini","minRamGiB":8,"nativeMacOS":true,"status":"native-preferred"},{"steamAppID":413150,"title":"Stardew Valley","engine":"MonoGame","api":"Native/DX11","recommendedBackend":"Native-macOS","configFormat":"xml","minRamGiB":8,"nativeMacOS":true,"status":"native-preferred"},{"steamAppID":264710,"title":"Subnautica","engine":"Unity","api":"Native/DX11","recommendedBackend":"Native-macOS","configFormat":"none","minRamGiB":8,"nativeMacOS":true,"status":"native-preferred"},{"steamAppID":892970,"title":"Valheim","engine":"Unity","api":"Native-Metal/DX11","recommendedBackend":"Native-macOS","configFormat":"none","minRamGiB":8,"nativeMacOS":true,"status":"native-preferred"},{"steamAppID":548430,"title":"Deep Rock Galactic","engine":"Unreal Engine 4","api":"DX11/DX12","recommendedBackend":"DXMT","configFormat":"unrealINI","minRamGiB":8,"nativeMacOS":false,"status":"supported"},{"steamAppID":1782210,"title":"Crab Game","engine":"Unity","api":"DX11","recommendedBackend":"DXMT","configFormat":"none","minRamGiB":8,"nativeMacOS":false,"status":"supported"},{"steamAppID":1808500,"title":"ARC Raiders","engine":"Unreal Engine 5","api":"DX12","recommendedBackend":"D3DMetal","configFormat":"unrealINI","minRamGiB":16,"nativeMacOS":false,"status":"caution-anticheat"},{"steamAppID":3564860,"title":"Stellar Blade Demo","engine":"Unreal Engine 4","api":"DX12","recommendedBackend":"D3DMetal","configFormat":"unrealINI","minRamGiB":16,"nativeMacOS":false,"status":"supported"},{"steamAppID":570,"title":"Dota 2","engine":"Source 2","api":"Native-Vulkan","recommendedBackend":"Native-macOS","configFormat":"none","minRamGiB":8,"nativeMacOS":true,"status":"native-preferred"},{"steamAppID":730,"title":"Counter-Strike 2","engine":"Source 2","api":"DX11/Vulkan","recommendedBackend":"DXMT-or-steamac","configFormat":"cfg","minRamGiB":16,"nativeMacOS":false,"status":"caution-anticheat"},{"steamAppID":1085660,"title":"Destiny 2","engine":"Tiger","api":"DX11","recommendedBackend":"None","configFormat":"none","minRamGiB":16,"nativeMacOS":false,"status":"blocked-anticheat"},{"steamAppID":1172470,"title":"Apex Legends","engine":"Source (modified)","api":"DX12/DX11","recommendedBackend":"None","configFormat":"none","minRamGiB":16,"nativeMacOS":false,"status":"blocked-anticheat"},{"steamAppID":578080,"title":"PUBG: BATTLEGROUNDS","engine":"Unreal Engine 4","api":"DX11/DX12","recommendedBackend":"None","configFormat":"none","minRamGiB":16,"nativeMacOS":false,"status":"blocked-anticheat"},{"steamAppID":359550,"title":"Tom Clancy's Rainbow Six Siege","engine":"Anvil","api":"DX12/DX11","recommendedBackend":"None","configFormat":"none","minRamGiB":16,"nativeMacOS":false,"status":"blocked-anticheat"}];
+
+let activeCatFilter = 'all';
+function statusBadge(g) {
+  const s = g.status || 'supported', fr = currentLang === 'fr';
+  if (s === 'verified-local') return `<span class="badge badge-solid">${fr ? 'Vérifié localement' : 'Verified local'}</span>`;
+  if (s === 'native-preferred') return `<span class="badge badge-solid">${fr ? 'macOS Natif' : 'Native macOS'}</span>`;
+  if (s === 'supported' || s === 'story-supported') return `<span class="badge badge-outline">${fr ? 'Prêt Mac' : 'Ready'}</span>`;
+  if (s === 'blocked-anticheat') return `<span class="badge badge-muted">${fr ? 'Bloqué Anti-Triche' : 'Anti-cheat blocked'}</span>`;
+  return `<span class="badge">${s.replace(/-/g, ' ')}</span>`;
+}
+function resetCatalogFilters() {
+  document.getElementById('cat-search').value = '';
+  activeCatFilter = 'all';
+  document.querySelectorAll('#cat-filters .tab-btn').forEach(b => {
+    const on = b.dataset.filter === 'all';
+    b.classList.toggle('active', on);
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+  renderCatalog();
+  document.getElementById('cat-search').focus();
+}
+function renderCatalog() {
+  const q = document.getElementById('cat-search').value.trim().toLowerCase();
+  const fr = currentLang === 'fr';
+  const rows = catalogGames.filter(g => {
+    if (activeCatFilter === 'verified' && !['verified-local','supported','story-supported'].includes(g.status)) return false;
+    if (activeCatFilter === 'native' && !g.nativeMacOS) return false;
+    if (activeCatFilter === 'autoconfig' && !['rdr2XML','unrealINI','creationINI','reEngineINI','jsonConfig'].includes(g.configFormat)) return false;
+    if (activeCatFilter === 'caution' && !['caution-anticheat','blocked-anticheat'].includes(g.status)) return false;
+    if (!q) return true;
+    return (g.title + ' ' + g.engine + ' ' + g.api + ' ' + g.recommendedBackend + ' ' + g.status + ' ' + (g.steamAppID || '')).toLowerCase().includes(q);
+  });
+  if (!rows.length) {
+    document.getElementById('cat-body').innerHTML = `
+      <tr>
+        <td colspan="5">
+          <div class="empty-state">
+            <span>${fr ? 'Aucun jeu ne correspond à votre recherche.' : 'No games match your current search or filter.'}</span>
+            <button type="button" class="btn btn-subtle btn-sm" onclick="resetCatalogFilters()">${fr ? 'Réinitialiser les filtres' : 'Reset filters'}</button>
+          </div>
+        </td>
+      </tr>`;
+  } else {
+    document.getElementById('cat-body').innerHTML = rows.map(g => `
+      <tr>
+        <td><strong>${g.title}</strong>${g.steamAppID ? ` <span class="mono dim" style="font-size:0.78rem">#${g.steamAppID}</span>` : ''}</td>
+        <td>${g.engine} · <span class="muted">${g.api}</span></td>
+        <td><span class="code-pill">${g.recommendedBackend}</span></td>
+        <td class="mono">${g.minRamGiB} GB+</td>
+        <td>${statusBadge(g)}</td>
+      </tr>
+    `).join('');
+  }
+  document.getElementById('cat-count').textContent = fr
+    ? `Affichage de ${rows.length} sur ${catalogGames.length} titres vérifiés.`
+    : `Showing ${rows.length} of ${catalogGames.length} curated titles.`;
+}
+document.getElementById('cat-search').addEventListener('input', renderCatalog);
+document.querySelectorAll('#cat-filters .tab-btn').forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll('#cat-filters .tab-btn').forEach(b => {
+      b.classList.remove('active');
+      b.setAttribute('aria-pressed', 'false');
+    });
+    btn.classList.add('active');
+    btn.setAttribute('aria-pressed', 'true');
+    activeCatFilter = btn.dataset.filter;
+    renderCatalog();
+  };
+});
+
+try {
+  const saved = localStorage.getItem('windmac_lang');
+  if (saved === 'fr') setLang('fr');
+  else { updateEstimator(); renderCatalog(); }
+} catch (e) { updateEstimator(); renderCatalog(); }
+</script>
+</body>
+</html>

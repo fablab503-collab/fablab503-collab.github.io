@@ -1,0 +1,887 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8-Step Interactive Tutorial — WindMac Studio 7.0 · D-CREATIONS</title>
+<meta name="description" content="Interactive 8-step WindMac Studio 7.0 walkthrough by D-CREATIONS: verify and install the signed Universal macOS DMG, run the offline hardware benchmark, apply MetalFX/Retina presets, pair controllers and iPhone, and launch Steam games safely.">
+<link rel="canonical" href="https://dcreations.fr/windmac/tutorial.html">
+<link rel="icon" type="image/png" href="assets/windmac-icon.png">
+<link rel="preload" href="assets/fonts/overpass-normal-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+(function(){try{var s=localStorage.getItem('dc_theme');var d=s?s==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.setAttribute('data-theme',d?'dark':'light');}catch(e){}})();
+</script>
+<link rel="stylesheet" href="styles.css?v=7.0.3">
+</head>
+<body>
+<a class="skip-link" href="#main" data-fr="Aller au contenu">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="header-left">
+      <a class="dc-back" href="https://dcreations.fr" title="Back to D-CREATIONS">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+        <span>D-CREATIONS</span>
+      </a>
+      <a class="brand" href="index.html">
+        <img src="assets/windmac-icon.png" alt="WindMac Studio official icon" width="32" height="32">
+        <span>WindMac <span class="brand-ver">7.0</span></span>
+      </a>
+    </div>
+
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html" data-fr="Aperçu">Overview</a>
+      <a href="index.html#settings" data-fr="Tous les réglages">All Settings</a>
+      <a href="index.html#workspaces" data-fr="Espaces">Workspaces</a>
+      <a href="index.html#catalog" data-fr="60 Jeux">60 Games</a>
+      <a href="tutorial.html" aria-current="page" data-fr="Tutoriel">Tutorial</a>
+      <a href="legal.html" data-fr="Mentions">Legal</a>
+    </nav>
+
+    <div class="header-actions">
+      <button type="button" class="icon-btn" data-lang-toggle aria-label="Switch language"><span data-btn-label>Français</span></button>
+      <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle theme" aria-pressed="false">
+        <svg data-icon-sun viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        <svg data-icon-moon viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <span data-theme-label>Dark</span>
+      </button>
+      <a class="btn btn-primary btn-sm header-cta" href="downloads/WindMac-7.0.dmg" download="WindMac-7.0.dmg">
+        <svg class="icon-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        <span data-fr="Télécharger">Download</span>
+      </a>
+      <button type="button" class="icon-btn menu-btn" id="mobile-menu-btn" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+    <div class="wrap">
+      <a href="index.html" data-fr="Aperçu">Overview</a>
+      <a href="index.html#settings" data-fr="Tous les réglages">All Settings</a>
+      <a href="index.html#workspaces" data-fr="Espaces">Workspaces</a>
+      <a href="index.html#catalog" data-fr="60 Jeux">60 Games</a>
+      <a href="tutorial.html" aria-current="page" data-fr="Tutoriel en 8 étapes">Tutorial</a>
+      <a href="legal.html" data-fr="Mentions &amp; licences">Legal &amp; Copyright</a>
+      <a href="privacy.html" data-fr="Confidentialité">Privacy</a>
+      <a href="support.html" data-fr="Support &amp; dépannage">Support</a>
+      <a href="downloads/WindMac-7.0.dmg" download="WindMac-7.0.dmg" data-fr="Télécharger WindMac 7.0 (21,4 Mo)">Download WindMac 7.0 (21.4 MB)</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="band hero">
+    <div class="wrap">
+      <div class="hero-top" style="margin-bottom:0">
+        <div class="hero-brand-row">
+          <img class="hero-icon" src="assets/windmac-icon.png" alt="WindMac Studio official Blue-Teal W icon" width="56" height="56">
+          <div class="hero-meta">
+            <span class="badge badge-solid" data-fr="Guide interactif en 8 étapes">8-Step Interactive Guide</span>
+            <span class="badge" data-fr="macOS 13+ Universel">Universal macOS 13+</span>
+            <span class="badge mono" data-fr="~5 minutes">~5 minutes</span>
+          </div>
+        </div>
+
+        <h1 data-fr="De l’installation au jeu fluide en 8 étapes claires.">From first install to smooth gameplay in 8 clear steps.</h1>
+
+        <p class="lead" data-fr="Suivez chaque étape avec des captures Retina réelles, des commandes prêtes à copier et une liste de progression enregistrée localement dans votre navigateur.">Follow every step with real Retina app screenshots, copy-ready verification commands, and an interactive checklist saved locally in your browser.</p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="#step-1">
+            <span data-fr="Commencer à l’étape 1">Start Step 1</span>
+            <svg class="icon-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+          </a>
+          <a class="btn btn-ghost btn-lg" href="downloads/WindMac-7.0.dmg" download="WindMac-7.0.dmg">
+            <svg class="icon-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span data-fr="Télécharger WindMac-7.0.dmg">Download WindMac-7.0.dmg</span>
+            <span class="btn-submeta">21.4 MB</span>
+          </a>
+          <a class="btn btn-subtle btn-lg" href="index.html#settings">
+            <span data-fr="Voir tous les réglages">Explore all settings</span>
+            <svg class="icon-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <!-- Architecture Tailoring Toggle -->
+        <div class="preview-bar" style="width:100%;margin-top:16px;margin-bottom:0;padding-top:20px;border-top:1px solid var(--line)">
+          <span class="muted" style="font-size:0.9375rem;font-weight:600" data-fr="Adaptez le guide à votre Mac :">Tailor the walkthrough to your Mac:</span>
+          <div class="segmented" role="group" aria-label="Mac architecture selector">
+            <button type="button" id="arch-arm" class="active" aria-pressed="true" onclick="setArch('arm')">
+              <span data-fr="Apple Silicon (M1–M5 · A18 Pro)">Apple Silicon (M1–M5 · A18 Pro)</span>
+            </button>
+            <button type="button" id="arch-intel" aria-pressed="false" onclick="setArch('intel')">
+              <span data-fr="Mac Intel (x86_64 · macOS 13+)">Intel Mac (x86_64 · macOS 13+)</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREREQUISITES + INTERACTIVE PROGRESS RAIL -->
+  <section class="band-soft">
+    <div class="wrap">
+      <div class="section-head" style="margin-bottom:22px">
+        <h2 data-fr="Avant de commencer — 3 prérequis simples">Before you start — 3 simple prerequisites</h2>
+        <p data-fr="WindMac fonctionne 100 % hors ligne sur votre Mac sans jamais embarquer de fichiers Windows, Wine ou Steam.">WindMac runs 100% locally on your Mac without ever bundling Windows, Wine, or Steam files.</p>
+      </div>
+
+      <div class="grid-3" style="margin-bottom:28px">
+        <div class="card">
+          <div class="card-head">
+            <span class="badge badge-solid mono">01</span>
+            <span class="badge" data-fr="macOS 13+">macOS 13+</span>
+          </div>
+          <h3 data-fr="Votre Mac">Your Mac</h3>
+          <p data-fr="Tout Mac Apple Silicon (A18 Pro, M1 à M5) ou Mac Intel x86_64 sous macOS 13 Ventura ou plus récent. 16 Go recommandés pour les jeux AAA DX12.">Any Apple Silicon Mac (A18 Pro, M1–M5) or Intel x86_64 Mac on macOS 13 Ventura or newer. 16 GB+ is recommended for heavy DX12 AAA titles.</p>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <span class="badge badge-solid mono">02</span>
+            <span class="badge" data-fr="Moteur installé">Bring your engine</span>
+          </div>
+          <h3 data-fr="CrossOver ou Whisky">CrossOver or Whisky</h3>
+          <p data-fr="Installez votre propre copie de CrossOver 26+ (recommandé pour D3DMetal + MetalFX) ou Whisky. WindMac détecte vos bottles automatiquement.">Install your own copy of CrossOver 26+ (recommended for D3DMetal + MetalFX) or Whisky. WindMac detects your bottles automatically.</p>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <span class="badge badge-solid mono">03</span>
+            <span class="badge" data-fr="Bibliothèque locale">Local library</span>
+          </div>
+          <h3 data-fr="Votre compte Steam">Your Steam account</h3>
+          <p data-fr="Connectez-vous dans Steam à l’intérieur de votre bottle. WindMac lit libraryfolders.vdf localement sans jamais demander votre mot de passe.">Sign in to Steam inside your bottle. WindMac reads <span class="code-pill">libraryfolders.vdf</span> locally and never asks for your Steam password.</p>
+        </div>
+      </div>
+
+      <!-- Sticky/Interactive Progress Tracker & Quick-Jump Rail -->
+      <div class="tutorial-progress-panel" id="progress-panel">
+        <div class="progress-head">
+          <div>
+            <strong id="progress-label">Progress: 0 / 8 steps completed</strong>
+            <div class="muted" style="font-size:0.875rem" data-fr="Cliquez sur une étape pour y accéder directement, ou cochez-la une fois terminée.">Click any pill to jump straight to that step, or mark steps done as you go.</div>
+          </div>
+          <button type="button" class="btn btn-subtle btn-sm" id="reset-progress-btn" onclick="resetProgress()">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+            <span data-fr="Réinitialiser la progression">Reset checklist</span>
+          </button>
+        </div>
+        <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0" id="progress-bar-role">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <div class="step-jump-grid" aria-label="Jump to tutorial step">
+          <a class="step-jump-btn" href="#step-1" data-jump="1"><span><span class="jump-num">01</span> <span data-fr="Installer le DMG">Install DMG</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></a>
+          <a class="step-jump-btn" href="#step-2" data-jump="2"><span><span class="jump-num">02</span> <span data-fr="Benchmark">Benchmark</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></a>
+          <a class="step-jump-btn" href="#step-3" data-jump="3"><span><span class="jump-num">03</span> <span data-fr="Profil calibré">Calibrated Profile</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></a>
+          <a class="step-jump-btn" href="#step-4" data-jump="4"><span><span class="jump-num">04</span> <span data-fr="Jeux &amp; Steam">Games &amp; Steam</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></a>
+          <a class="step-jump-btn" href="#step-5" data-jump="5"><span><span class="jump-num">05</span> <span data-fr="Manettes">Controllers</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></a>
+          <a class="step-jump-btn" href="#step-6" data-jump="6"><span><span class="jump-num">06</span> <span data-fr="HUD &amp; iPhone">HUD &amp; iPhone</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></a>
+          <a class="step-jump-btn" href="#step-7" data-jump="7"><span><span class="jump-num">07</span> <span data-fr="Optimiser &amp; Jouer">Optimize &amp; Play</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></a>
+          <a class="step-jump-btn" href="#step-8" data-jump="8"><span><span class="jump-num">08</span> <span data-fr="Légal &amp; Privé">Legal &amp; Privacy</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></a>
+        </div>
+      </div>
+
+      <!-- 8 RICH INTERACTIVE STEPS -->
+      <div class="step-list">
+
+        <!-- STEP 1 -->
+        <article class="step-card" id="step-1" data-step="1">
+          <div class="step-header">
+            <div class="step-title-group">
+              <div class="step-num">01</div>
+              <div>
+                <h3 data-fr="Télécharger, installer dans Applications et éjecter le DMG">Download, install into Applications, and eject the DMG</h3>
+                <div class="hero-meta" style="margin-top:6px">
+                  <span class="badge mono">WindMac-7.0.dmg · 21.4 MB</span>
+                  <span class="badge" data-fr="Signé Developer ID">Signed Developer ID</span>
+                </div>
+              </div>
+            </div>
+            <button type="button" class="btn btn-subtle btn-sm" data-step-toggle="1" aria-pressed="false" onclick="toggleStep(1)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-step-btn-label>Mark done</span>
+            </button>
+          </div>
+
+          <div class="step-body">
+            <p class="muted" data-fr-html="Ouvrez le fichier signé <span class=&quot;code-pill&quot;>WindMac-7.0.dmg</span>, glissez <strong>WindMac</strong> dans le dossier <strong>Applications</strong>, puis <strong>éjectez le volume</strong> dans le Finder avant de lancer l’app.">Open the signed <span class="code-pill">WindMac-7.0.dmg</span>, drag <strong>WindMac</strong> onto the <strong>Applications</strong> folder, and <strong>eject the disk image</strong> in Finder before launching.</p>
+
+            <div class="callout-notice">
+              <div class="callout-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+                <span data-fr="Important : ne lancez jamais WindMac depuis le DMG monté">Important: never launch WindMac from inside the mounted DMG</span>
+              </div>
+              <p data-fr="Lancer une app directement depuis le volume monté WindMac Studio provoque un arrêt macOS (SIGBUS) si l’image disque est démontée pendant l’utilisation. Ouvrez toujours /Applications/WindMac.app.">Running an app directly from the mounted <span class="code-pill">WindMac Studio</span> disk image causes macOS to stop it (<span class="code-pill">SIGBUS</span>) if the disk image is unmounted. Always launch <span class="code-pill">/Applications/WindMac.app</span>.</p>
+            </div>
+
+            <div class="callout-notice" style="margin-top:12px">
+              <div class="callout-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></svg>
+                <span id="arch-step1-title">Apple Silicon engine routing</span>
+              </div>
+              <p id="arch-step1-body">WindMac detects your CrossOver 26+ bottle and enables D3DMetal + MetalFX Temporal Upscaling + MSync automatically without bundling Wine or GPL binaries.</p>
+            </div>
+
+            <div class="cmd-box">
+              <div class="cmd-top">
+                <span class="cmd-label" data-fr="Optionnel : vérifier l’empreinte SHA-256 dans le Terminal">Optional: verify the DMG SHA-256 in Terminal</span>
+                <button type="button" class="btn btn-subtle btn-sm" data-copy-target="cmd-sha">
+                  <svg data-icon-copy viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                  <svg data-icon-check viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span data-btn-label data-fr="Copier la commande">Copy command</span>
+                </button>
+              </div>
+              <pre class="cmd-pre" id="cmd-sha">shasum -a 256 ~/Downloads/WindMac-7.0.dmg
+# Expected: b5632d75f1de417a2819307212fb3f49cbe1abe119037b3b1408b42c71498946</pre>
+            </div>
+
+            <div class="step-media">
+              <div class="media-frame">
+                <img src="assets/shots/09-tutorial-first-install.png" alt="WindMac Studio Step 1 First Installation and Engine Detection Guide" width="2560" height="1600" loading="lazy" decoding="async">
+                <div class="frame-bar">
+                  <strong data-fr="Assistant de premier lancement — Détection moteur &amp; DMG">First-Launch Assistant — DMG &amp; Engine Detection</strong>
+                  <span class="badge mono">Step 1 / 8</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="step-footer">
+            <a class="btn btn-ghost btn-sm" href="downloads/WindMac-7.0.dmg" download="WindMac-7.0.dmg">
+              <svg class="icon-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span data-fr="Télécharger WindMac-7.0.dmg">Download WindMac-7.0.dmg</span>
+            </a>
+            <a class="btn btn-primary btn-sm" href="#step-2">
+              <span data-fr="Étape 2 : Benchmark matériel">Next: Step 2 Benchmark</span>
+              <svg class="icon-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- STEP 2 -->
+        <article class="step-card" id="step-2" data-step="2">
+          <div class="step-header">
+            <div class="step-title-group">
+              <div class="step-num">02</div>
+              <div>
+                <h3 data-fr="Lancer le benchmark matériel hors ligne">Run the offline hardware benchmark</h3>
+                <div class="hero-meta" style="margin-top:6px">
+                  <span class="badge mono">⌘3 · Benchmark Lab</span>
+                  <span class="badge" data-fr="100 % local · ~8 s">100% local · ~8 sec</span>
+                </div>
+              </div>
+            </div>
+            <button type="button" class="btn btn-subtle btn-sm" data-step-toggle="2" aria-pressed="false" onclick="toggleStep(2)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-step-btn-label>Mark done</span>
+            </button>
+          </div>
+
+          <div class="step-body">
+            <p class="muted" data-fr-html="Ouvrez <strong>Benchmark Lab</strong> (<span class=&quot;code-pill&quot;>⌘3</span>) dans la barre latérale puis cliquez sur <strong>Run Benchmark</strong>. Au lieu de deviner votre matériel, WindMac mesure directement votre puce en trois passes rapides :">Open <strong>Benchmark Lab</strong> (<span class="code-pill">⌘3</span>) in the sidebar and click <strong>Run Benchmark</strong>. Instead of guessing your Mac's specs, WindMac measures your real silicon across three quick passes:</p>
+            <ul class="step-bullets">
+              <li data-fr="Débit CPU entiers &amp; flottants (GFLOP/s) sur cœurs haute performance.">CPU integer and floating-point throughput (GFLOP/s) on performance cores.</li>
+              <li data-fr="Bande passante mémoire unifiée / système (Go/s) pour calculer le plafond de textures sans swap.">Unified / system memory bandwidth (GB/s) to set safe swap-free texture budgets.</li>
+              <li data-fr="5 passes GPU Metal chronométrées après 2 préchauffages pour éliminer les pics à froid.">5 timed Metal GPU compute passes after 2 warm-ups to eliminate cold-start jitter.</li>
+            </ul>
+
+            <div class="step-media">
+              <div class="media-frame">
+                <img src="assets/shots/03-benchmark-lab.png" alt="WindMac Studio Offline Benchmark Lab with 5-Pass Metal GPU Chart" width="2560" height="1600" loading="lazy" decoding="async">
+                <div class="frame-bar">
+                  <strong data-fr="Benchmark Lab — Passes GPU Metal &amp; Score unifié">Benchmark Lab — 5-Pass Metal GPU Chart &amp; Unified Score</strong>
+                  <span class="badge mono">⌘3</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="step-footer">
+            <a class="btn btn-subtle btn-sm" href="#step-1">
+              <svg class="icon-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+              <span data-fr="Étape 1">Step 1</span>
+            </a>
+            <a class="btn btn-primary btn-sm" href="#step-3">
+              <span data-fr="Étape 3 : Profil calibré">Next: Step 3 Profile</span>
+              <svg class="icon-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- STEP 3 -->
+        <article class="step-card" id="step-3" data-step="3">
+          <div class="step-header">
+            <div class="step-title-group">
+              <div class="step-num">03</div>
+              <div>
+                <h3 data-fr="Vérifier votre profil calibré et votre Picture Mode">Review your calibrated profile &amp; Picture Mode</h3>
+                <div class="hero-meta" style="margin-top:6px">
+                  <span class="badge" data-fr="28 profils Mac">28 Mac Profiles</span>
+                  <span class="badge" data-fr="Explication en français clair">Plain-Word Rationale</span>
+                </div>
+              </div>
+            </div>
+            <button type="button" class="btn btn-subtle btn-sm" data-step-toggle="3" aria-pressed="false" onclick="toggleStep(3)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-step-btn-label>Mark done</span>
+            </button>
+          </div>
+
+          <div class="step-body">
+            <p class="muted" data-fr="WindMac traduit vos mesures en un profil concret (résolution, upscaling MetalFX / FSR 2, niveau de textures, rafraîchissement) et explique chaque choix en mots simples.">WindMac translates your benchmark numbers into a concrete baseline (resolution, MetalFX / FSR 2 upscaling, texture ceiling, and refresh pacing) and explains every choice in plain language.</p>
+
+            <div class="callout-notice">
+              <div class="callout-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
+                <span id="arch-step3-title">Example Apple Silicon baseline (M2 Pro 16 GB)</span>
+              </div>
+              <p id="arch-step3-body">2560×1440 · FSR 2 / MetalFX Quality · High · 120 Hz ProMotion. The ≤16 GB guardrail caps AAA texture pools under the ~13.7 GB unified-memory swap cliff while keeping crisp Retina detail.</p>
+            </div>
+
+            <div class="grid-4" style="margin-top:16px">
+              <div class="est-box"><div class="est-k">Mode 1</div><div class="est-v" style="font-size:0.95rem">Crisp Retina</div></div>
+              <div class="est-box"><div class="est-k">Mode 2</div><div class="est-v" style="font-size:0.95rem">Balanced MetalFX</div></div>
+              <div class="est-box"><div class="est-k">Mode 3</div><div class="est-v" style="font-size:0.95rem">120 Hz Smooth</div></div>
+              <div class="est-box"><div class="est-k">Mode 4</div><div class="est-v" style="font-size:0.95rem">Quiet Battery</div></div>
+            </div>
+
+            <div class="step-media">
+              <div class="media-frame">
+                <img src="assets/shots/10-tutorial-profile.png" alt="WindMac Studio Step 3 Measured Profile and Plain-Word Rationale" width="2560" height="1600" loading="lazy" decoding="async">
+                <div class="frame-bar">
+                  <strong data-fr="Profil calibré — Résolution, upscaling &amp; garde-fou RAM">Calibrated Profile — Resolution, Upscaling &amp; Memory Guardrail</strong>
+                  <a class="btn btn-subtle btn-sm" href="index.html#estimator">
+                    <span data-fr="Tester les 28 profils Mac">Try 28-Mac Estimator</span>
+                    <svg class="icon-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="step-footer">
+            <a class="btn btn-subtle btn-sm" href="#step-2">
+              <svg class="icon-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+              <span data-fr="Étape 2">Step 2</span>
+            </a>
+            <a class="btn btn-primary btn-sm" href="#step-4">
+              <span data-fr="Étape 4 : Bibliothèque &amp; 60 Jeux">Next: Step 4 Games</span>
+              <svg class="icon-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- STEP 4 -->
+        <article class="step-card" id="step-4" data-step="4">
+          <div class="step-header">
+            <div class="step-title-group">
+              <div class="step-num">04</div>
+              <div>
+                <h3 data-fr="Choisir un jeu installé ou parcourir les 60 titres Steam">Pick an installed game or browse the 60-game Steam catalog</h3>
+                <div class="hero-meta" style="margin-top:6px">
+                  <span class="badge mono">⌘2 · Game Library</span>
+                  <span class="badge mono">⌘F · Search</span>
+                </div>
+              </div>
+            </div>
+            <button type="button" class="btn btn-subtle btn-sm" data-step-toggle="4" aria-pressed="false" onclick="toggleStep(4)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-step-btn-label>Mark done</span>
+            </button>
+          </div>
+
+          <div class="step-body">
+            <p class="muted" data-fr-html="Ouvrez <strong>Game Library</strong> (<span class=&quot;code-pill&quot;>⌘2</span>) pour voir automatiquement tous vos disques Steam via <span class=&quot;code-pill&quot;>libraryfolders.vdf</span>, les téléchargements en cours, l’état Steam Cloud et les diffs de configuration par jeu — ou ouvrez <strong>Steam Store (60)</strong> pour installer un titre vérifié en un clic.">Open <strong>Game Library</strong> (<span class="code-pill">⌘2</span>) to see every Steam library via <span class="code-pill">libraryfolders.vdf</span>, live download bars, Steam Cloud sync status, and side-by-side config diffs — or open <strong>Steam Store (60)</strong> to install curated Mac-ready titles with one click.</p>
+
+            <div class="step-media">
+              <div class="step-media-bar">
+                <span class="mono dim" style="font-size:0.84rem" data-fr="Basculer entre les deux vues de l’étape 4 :">Switch between both Step 4 views:</span>
+                <div class="segmented" role="group" aria-label="Step 4 screenshot switcher">
+                  <button type="button" class="active" aria-pressed="true" onclick="swapShot(this,'shot-step4','assets/shots/02-library-inspector.png','Game Library &amp; Profile Diff Inspector')"><span data-fr="Bibliothèque (⌘2)">Game Library (⌘2)</span></button>
+                  <button type="button" aria-pressed="false" onclick="swapShot(this,'shot-step4','assets/shots/02b-steam-store-catalog.png','Built-In 60-Game Steam Catalog')"><span data-fr="Catalogue 60 Jeux">60-Game Catalog</span></button>
+                </div>
+              </div>
+              <div class="media-frame">
+                <img id="shot-step4" src="assets/shots/02-library-inspector.png" alt="WindMac Studio Game Library and Profile Diff Inspector" width="2560" height="1600" loading="lazy" decoding="async">
+                <div class="frame-bar">
+                  <strong id="shot-step4-cap">Game Library &amp; Profile Diff Inspector</strong>
+                  <a class="btn btn-subtle btn-sm" href="index.html#catalog">
+                    <span data-fr="Chercher dans les 60 jeux">Search all 60 games</span>
+                    <svg class="icon-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="step-footer">
+            <a class="btn btn-subtle btn-sm" href="#step-3">
+              <svg class="icon-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+              <span data-fr="Étape 3">Step 3</span>
+            </a>
+            <a class="btn btn-primary btn-sm" href="#step-5">
+              <span data-fr="Étape 5 : Manettes &amp; Game Mode">Next: Step 5 Controllers</span>
+              <svg class="icon-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- STEP 5 -->
+        <article class="step-card" id="step-5" data-step="5">
+          <div class="step-header">
+            <div class="step-title-group">
+              <div class="step-num">05</div>
+              <div>
+                <h3 data-fr="Connecter vos manettes avec macOS Game Mode">Connect controllers with macOS Game Mode</h3>
+                <div class="hero-meta" style="margin-top:6px">
+                  <span class="badge mono">⌘7 · Controllers</span>
+                  <span class="badge">DualSense · Xbox · Switch Pro</span>
+                </div>
+              </div>
+            </div>
+            <button type="button" class="btn btn-subtle btn-sm" data-step-toggle="5" aria-pressed="false" onclick="toggleStep(5)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-step-btn-label>Mark done</span>
+            </button>
+          </div>
+
+          <div class="step-body">
+            <p class="muted" data-fr-html="Associez votre manette PS5 DualSense, Xbox Wireless ou Nintendo Switch Pro en Bluetooth ou USB-C. WindMac déclare nativement <span class=&quot;code-pill&quot;>LSSupportsGameMode</span> et <span class=&quot;code-pill&quot;>GCSupportsGameMode</span> pour activer le Mode Jeu macOS (priorité GPU + latence Bluetooth réduite).">Pair any PlayStation DualSense, Xbox Wireless, or Nintendo Switch Pro controller over Bluetooth or USB-C. WindMac declares <span class="code-pill">LSSupportsGameMode</span> and <span class="code-pill">GCSupportsGameMode</span> so macOS automatically prioritizes GPU scheduling and cuts Bluetooth controller latency.</p>
+
+            <div class="step-media">
+              <div class="media-frame">
+                <img src="assets/shots/07-controllers-input.png" alt="WindMac Studio Controllers and macOS Game Mode Input Deck" width="2560" height="1600" loading="lazy" decoding="async">
+                <div class="frame-bar">
+                  <strong data-fr="Manettes &amp; Entrées — HID direct CrossOver &amp; Game Mode">Controllers &amp; Input Deck — Direct CrossOver HID &amp; Game Mode</strong>
+                  <span class="badge mono">⌘7</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="step-footer">
+            <a class="btn btn-subtle btn-sm" href="#step-4">
+              <svg class="icon-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+              <span data-fr="Étape 4">Step 4</span>
+            </a>
+            <a class="btn btn-primary btn-sm" href="#step-6">
+              <span data-fr="Étape 6 : HUD silencieux &amp; iPhone">Next: Step 6 HUD &amp; iPhone</span>
+              <svg class="icon-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- STEP 6 -->
+        <article class="step-card" id="step-6" data-step="6">
+          <div class="step-header">
+            <div class="step-title-group">
+              <div class="step-num">06</div>
+              <div>
+                <h3 data-fr="Garder Metal HUD silencieux &amp; associer iPhone, iPad, TV ou Watch">Keep Metal HUD silent &amp; pair iPhone, iPad, TV or Watch</h3>
+                <div class="hero-meta" style="margin-top:6px">
+                  <span class="badge mono">⌘5 · Performance</span>
+                  <span class="badge mono">⌘6 · Bonjour Bridge</span>
+                </div>
+              </div>
+            </div>
+            <button type="button" class="btn btn-subtle btn-sm" data-step-toggle="6" aria-pressed="false" onclick="toggleStep(6)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-step-btn-label>Mark done</span>
+            </button>
+          </div>
+
+          <div class="step-body">
+            <p class="muted" id="arch-step6-body">By default WindMac keeps the Metal overlay invisible while recording real FPS and 1% lows after each session. Press <span class="code-pill">⌘⇧H</span> anytime if you want the live overlay on screen, or turn on <strong>iPhone &amp; Streaming</strong> (<span class="code-pill">⌘6</span>) for 6-digit Bonjour / Tailscale pairing with iPhone, iPad, Apple TV, and Apple Watch.</p>
+
+            <div class="cmd-box">
+              <div class="cmd-top">
+                <span class="cmd-label">cxbottle.conf — Silent Metal HUD Telemetry Keys</span>
+                <button type="button" class="btn btn-subtle btn-sm" data-copy-target="cmd-hud">
+                  <svg data-icon-copy viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                  <svg data-icon-check viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span data-btn-label data-fr="Copier les clés">Copy keys</span>
+                </button>
+              </div>
+              <pre class="cmd-pre" id="cmd-hud">"MTL_HUD_ENABLED" = "0"
+"MTL_HUD_LOG_ENABLED" = "1"
+"D3DM_ENABLE_METALFX" = "1"
+"WINEMSYNC" = "1"</pre>
+            </div>
+
+            <div class="step-media">
+              <div class="step-media-bar">
+                <span class="mono dim" style="font-size:0.84rem" data-fr="Explorer télémétrie &amp; compagnon :">Inspect telemetry &amp; companion screens:</span>
+                <div class="segmented" role="group" aria-label="Step 6 screenshot switcher">
+                  <button type="button" class="active" aria-pressed="true" onclick="swapShot(this,'shot-step6','assets/shots/05-performance-telemetry.png','Silent Metal HUD Telemetry &amp; 1% Low Charts')"><span data-fr="Télémétrie (⌘5)">Telemetry (⌘5)</span></button>
+                  <button type="button" aria-pressed="false" onclick="swapShot(this,'shot-step6','assets/shots/06-iphone-streaming.png','iPhone &amp; Streaming — Bonjour 6-Digit Pairing')"><span data-fr="Pont iPhone (⌘6)">iPhone Bridge (⌘6)</span></button>
+                  <button type="button" aria-pressed="false" onclick="swapShot(this,'shot-step6','assets/shots/04-engines-bottles.png','Engines &amp; Bottles — Live cxbottle.conf Switches')"><span data-fr="Bottles (⌘4)">Bottles (⌘4)</span></button>
+                </div>
+              </div>
+              <div class="media-frame">
+                <img id="shot-step6" src="assets/shots/05-performance-telemetry.png" alt="WindMac Studio Silent Metal HUD Performance Telemetry" width="2560" height="1600" loading="lazy" decoding="async">
+                <div class="frame-bar">
+                  <strong id="shot-step6-cap">Silent Metal HUD Telemetry &amp; 1% Low Charts</strong>
+                  <span class="badge mono">⌘5 · ⌘6</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="step-footer">
+            <a class="btn btn-subtle btn-sm" href="#step-5">
+              <svg class="icon-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+              <span data-fr="Étape 5">Step 5</span>
+            </a>
+            <a class="btn btn-primary btn-sm" href="#step-7">
+              <span data-fr="Étape 7 : Optimiser &amp; Jouer">Next: Step 7 Optimize &amp; Play</span>
+              <svg class="icon-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- STEP 7 -->
+        <article class="step-card" id="step-7" data-step="7">
+          <div class="step-header">
+            <div class="step-title-group">
+              <div class="step-num">07</div>
+              <div>
+                <h3 data-fr="Cliquer sur Optimize &amp; Play (sauvegardes atomiques)">Click Optimize &amp; Play (with transactional backups)</h3>
+                <div class="hero-meta" style="margin-top:6px">
+                  <span class="badge mono">⌘⏎ · Launch</span>
+                  <span class="badge mono">⌘. · Stop</span>
+                  <span class="badge" data-fr="5 moteurs · .bak-* auto">5 Engines · Auto .bak-*</span>
+                </div>
+              </div>
+            </div>
+            <button type="button" class="btn btn-subtle btn-sm" data-step-toggle="7" aria-pressed="false" onclick="toggleStep(7)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-step-btn-label>Mark done</span>
+            </button>
+          </div>
+
+          <div class="step-body">
+            <p class="muted" data-fr-html="Avant de modifier <span class=&quot;code-pill&quot;>system.xml</span>, <span class=&quot;code-pill&quot;>GameUserSettings.ini</span>, <span class=&quot;code-pill&quot;>*Prefs.ini</span>, <span class=&quot;code-pill&quot;>config.ini</span> ou <span class=&quot;code-pill&quot;>UserSettings.json</span>, WindMac vérifie que le jeu est arrêté, enregistre une copie horodatée <span class=&quot;code-pill&quot;>.bak-*</span>, force le mode Sans bordure + VSync Off + plafond de textures sûr, puis met la fenêtre du jeu au premier plan.">Before touching <span class="code-pill">system.xml</span>, <span class="code-pill">GameUserSettings.ini</span>, <span class="code-pill">*Prefs.ini</span>, <span class="code-pill">config.ini</span>, or <span class="code-pill">UserSettings.json</span>, WindMac verifies the game is stopped, writes a timestamped <span class="code-pill">.bak-*</span> backup, enforces Borderless + VSync Off + safe texture caps, and brings the game window forward.</p>
+
+            <div class="cmd-box">
+              <div class="cmd-top">
+                <span class="cmd-label" data-fr="Option CLI (windmac-cli-universal)">Optional standalone CLI check (windmac-cli-universal)</span>
+                <button type="button" class="btn btn-subtle btn-sm" data-copy-target="cmd-cli">
+                  <svg data-icon-copy viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                  <svg data-icon-check viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span data-btn-label data-fr="Copier la commande">Copy command</span>
+                </button>
+              </div>
+              <pre class="cmd-pre" id="cmd-cli">windmac doctor &amp;&amp; windmac profile --json</pre>
+            </div>
+
+            <div class="step-media">
+              <div class="step-media-bar">
+                <span class="mono dim" style="font-size:0.84rem" data-fr="Command Center &amp; Restauration rapide :">Command Center &amp; Backup Recovery:</span>
+                <div class="segmented" role="group" aria-label="Step 7 screenshot switcher">
+                  <button type="button" class="active" aria-pressed="true" onclick="swapShot(this,'shot-step7','assets/shots/01-command-center-dark.png','Command Center — Optimize &amp; Play + Window Sentinel')"><span data-fr="Command Center (⌘1)">Command Center (⌘1)</span></button>
+                  <button type="button" aria-pressed="false" onclick="swapShot(this,'shot-step7','assets/shots/08-diagnostics-selftest.png','Diagnostics — One-Click Restore &amp; Self-Test')"><span data-fr="Restauration (⌘8)">Diagnostics &amp; Restore (⌘8)</span></button>
+                </div>
+              </div>
+              <div class="media-frame">
+                <img id="shot-step7" src="assets/shots/01-command-center-dark.png" alt="WindMac Studio Command Center Optimize and Play" width="2360" height="1480" loading="lazy" decoding="async">
+                <div class="frame-bar">
+                  <strong id="shot-step7-cap">Command Center — Optimize &amp; Play + Window Sentinel</strong>
+                  <span class="badge mono">⌘⏎ · ⌘8</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="step-footer">
+            <a class="btn btn-subtle btn-sm" href="#step-6">
+              <svg class="icon-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+              <span data-fr="Étape 6">Step 6</span>
+            </a>
+            <a class="btn btn-primary btn-sm" href="#step-8">
+              <span data-fr="Étape 8 : Légal &amp; Confidentialité">Next: Step 8 Legal</span>
+              <svg class="icon-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- STEP 8 -->
+        <article class="step-card" id="step-8" data-step="8">
+          <div class="step-header">
+            <div class="step-title-group">
+              <div class="step-num">08</div>
+              <div>
+                <h3 data-fr="Consulter les mentions légales, la confidentialité et l’auto-test">Inspect copyright, zero-telemetry privacy &amp; self-test anytime</h3>
+                <div class="hero-meta" style="margin-top:6px">
+                  <span class="badge badge-solid" data-fr="Zéro télémétrie">Zero Telemetry</span>
+                  <span class="badge" data-fr="Zéro code GPL lié">Zero GPL Linked</span>
+                </div>
+              </div>
+            </div>
+            <button type="button" class="btn btn-subtle btn-sm" data-step-toggle="8" aria-pressed="false" onclick="toggleStep(8)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-step-btn-label>Mark done</span>
+            </button>
+          </div>
+
+          <div class="step-body">
+            <p class="muted" data-fr="Cliquez sur © 2026 D-Creations · Legal en bas de la barre latérale de WindMac pour ouvrir à tout moment l’audit clean-room, les attributions de licences et votre politique zéro télémétrie.">Click <strong>© 2026 D-Creations · Legal</strong> at the bottom of the WindMac sidebar anytime for the complete clean-room licensing boundary, third-party attributions, and zero-telemetry privacy record.</p>
+
+            <div class="grid-2" style="margin-top:18px">
+              <div class="shot-card">
+                <div class="shot-card-top"><strong data-fr="Étape 8 · Confidentialité &amp; Droits">Step 8 · Built-In Copyright &amp; Privacy</strong><span class="mono dim">Zero Telemetry</span></div>
+                <img src="assets/shots/11-tutorial-copyright.png" alt="WindMac Studio Step 8 Built-In Copyright and Privacy Notice" width="2560" height="1600" loading="lazy" decoding="async">
+              </div>
+              <div class="shot-card">
+                <div class="shot-card-top"><strong data-fr="Fiche À propos &amp; Licences">About &amp; Legal Sheet</strong><span class="mono dim">Full Attributions</span></div>
+                <img src="assets/shots/12-about-copyright.png" alt="WindMac Studio About and Open-Source Legal Sheet" width="2560" height="1600" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </div>
+
+          <div class="step-footer">
+            <a class="btn btn-subtle btn-sm" href="#step-7">
+              <svg class="icon-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+              <span data-fr="Étape 7">Step 7</span>
+            </a>
+            <div style="display:flex;flex-wrap:wrap;gap:10px">
+              <a class="btn btn-ghost btn-sm" href="legal.html">
+                <span data-fr="Mentions &amp; audit propre">Legal &amp; clean-room</span>
+                <svg class="icon-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+              <a class="btn btn-subtle btn-sm" href="privacy.html"><span data-fr="Confidentialité">Privacy</span></a>
+              <a class="btn btn-subtle btn-sm" href="support.html"><span data-fr="Support &amp; FAQ">Support &amp; FAQ</span></a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- KEYBOARD SHORTCUTS CHEAT SHEET + FINAL ACTION BAR -->
+  <section class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 data-fr="Raccourcis clavier WindMac Studio 7.0">WindMac Studio 7.0 keyboard shortcuts</h2>
+        <p data-fr="Pilotez les 9 espaces, lancez un jeu optimisé ou basculez Metal HUD sans quitter le clavier.">Navigate all 9 workspaces, trigger Optimize &amp; Play, or toggle Metal HUD right from the keyboard.</p>
+      </div>
+
+      <div class="shortcut-grid" style="margin-bottom:32px">
+        <div class="shortcut-item"><span class="code-pill">⌘1 – ⌘8</span><span data-fr="Changer d’espace Studio">Switch Studio workspace</span></div>
+        <div class="shortcut-item"><span class="code-pill">⌘F</span><span data-fr="Rechercher un jeu">Search game library</span></div>
+        <div class="shortcut-item"><span class="code-pill">⌘⏎</span><span data-fr="Optimiser &amp; Jouer">Optimize &amp; Play selected game</span></div>
+        <div class="shortcut-item"><span class="code-pill">⌘.</span><span data-fr="Arrêter la session proprement">Stop active game cleanly</span></div>
+        <div class="shortcut-item"><span class="code-pill">⌘R</span><span data-fr="Rescanner Steam &amp; bottles">Rescan Steam &amp; bottles</span></div>
+        <div class="shortcut-item"><span class="code-pill">⌘⇧H</span><span data-fr="Afficher / masquer Metal HUD">Toggle live Metal HUD overlay</span></div>
+      </div>
+
+      <div class="panel" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px">
+        <div>
+          <h3 style="margin:0 0 4px" data-fr="Prêt à installer WindMac Studio 7.0 ?">Ready to install WindMac Studio 7.0?</h3>
+          <p class="muted" data-fr="Installateur macOS 13+ Universel signé (Apple Silicon &amp; Intel) — 21,4 Mo.">Signed Universal macOS 13+ installer (Apple Silicon &amp; Intel) — 21.4 MB.</p>
+        </div>
+        <div class="hero-actions" style="margin-top:0">
+          <a class="btn btn-primary" href="downloads/WindMac-7.0.dmg" download="WindMac-7.0.dmg">
+            <svg class="icon-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span data-fr="Télécharger le DMG">Download DMG</span>
+          </a>
+          <a class="btn btn-ghost" href="index.html">
+            <svg class="icon-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+            <span data-fr="Retour à l’aperçu">Back to Overview</span>
+          </a>
+          <a class="btn btn-subtle" href="support.html"><span data-fr="Support &amp; FAQ">Support &amp; FAQ</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <div class="footer-wordmark">D-CREATIONS</div>
+        <p style="max-width:40ch" data-fr="Studio logiciel indépendant à Montpellier, France. Conçu en Rust et Swift clean-room — noir, blanc, Overpass, zéro traceur.">Independent software studio in Montpellier, France. Built in clean-room Rust and Swift — black, white, Overpass, zero trackers.</p>
+        <p class="mono dim" style="font-size:0.8125rem;margin-top:10px">EI Daniel Madac · SIREN 988 794 582 · contact@dcreations.fr</p>
+      </div>
+      <div class="footer-col">
+        <h3>WindMac 7.0</h3>
+        <ul>
+          <li><a href="index.html" data-fr="Aperçu">Overview</a></li>
+          <li><a href="index.html#settings" data-fr="Tous les réglages &amp; 28 Macs">All Settings &amp; 28 Macs</a></li>
+          <li><a href="index.html#catalog" data-fr="Top 60 Jeux">Top 60 Games</a></li>
+          <li><a href="tutorial.html" data-fr="Tutoriel en 8 étapes">8-Step Tutorial</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3 data-fr="Studio &amp; Mentions">Studio &amp; Legal</h3>
+        <ul>
+          <li><a href="https://dcreations.fr">dcreations.fr</a></li>
+          <li><a href="legal.html" data-fr="Droits &amp; Clean-Room">Copyright &amp; Clean-Room</a></li>
+          <li><a href="privacy.html" data-fr="Confidentialité">Privacy Policy</a></li>
+          <li><a href="support.html" data-fr="Support &amp; FAQ">Support &amp; FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-fr="Copyright © 2026 D-CREATIONS (Daniel Madac). Tous droits réservés.">Copyright © 2026 D-CREATIONS (Daniel Madac). All rights reserved.</span>
+      <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle theme" aria-pressed="false">
+        <svg data-icon-sun viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        <svg data-icon-moon viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <span data-theme-label>Dark</span>
+      </button>
+    </div>
+  </div>
+</footer>
+
+<script src="site.js?v=7.0.2" defer></script>
+<script>
+const STEP_STORE = 'windmac_tutorial_done';
+let activeArch = 'arm';
+let doneSteps = new Set();
+
+try {
+  const raw = JSON.parse(localStorage.getItem(STEP_STORE) || '[]');
+  if (Array.isArray(raw)) raw.forEach(n => { if (n >= 1 && n <= 8) doneSteps.add(n); });
+} catch (e) {}
+
+function saveDone() {
+  try { localStorage.setItem(STEP_STORE, JSON.stringify(Array.from(doneSteps))); } catch (e) {}
+}
+
+function renderProgress() {
+  const fr = document.documentElement.lang === 'fr';
+  const count = doneSteps.size;
+  const pct = Math.round((count / 8) * 100);
+  const label = document.getElementById('progress-label');
+  if (label) {
+    label.textContent = count === 8
+      ? (fr ? 'Terminé : 8 / 8 étapes complétées !' : 'All set: 8 / 8 steps completed!')
+      : (fr ? `Progression : ${count} / 8 étapes terminées` : `Progress: ${count} / 8 steps completed`);
+  }
+  const fill = document.getElementById('progress-fill');
+  if (fill) fill.style.width = pct + '%';
+  const bar = document.getElementById('progress-bar-role');
+  if (bar) bar.setAttribute('aria-valuenow', String(count));
+
+  for (let i = 1; i <= 8; i++) {
+    const isDone = doneSteps.has(i);
+    const card = document.querySelector(`[data-step="${i}"]`);
+    if (card) card.classList.toggle('is-complete', isDone);
+    const jump = document.querySelector(`[data-jump="${i}"]`);
+    if (jump) jump.classList.toggle('is-complete', isDone);
+    const btn = document.querySelector(`[data-step-toggle="${i}"]`);
+    if (btn) {
+      btn.classList.toggle('is-done', isDone);
+      btn.setAttribute('aria-pressed', isDone ? 'true' : 'false');
+      const span = btn.querySelector('[data-step-btn-label]');
+      if (span) {
+        span.textContent = isDone
+          ? (fr ? 'Terminé' : 'Completed')
+          : (fr ? 'Marquer terminé' : 'Mark done');
+      }
+    }
+  }
+}
+
+function toggleStep(n) {
+  if (doneSteps.has(n)) doneSteps.delete(n);
+  else doneSteps.add(n);
+  saveDone();
+  renderProgress();
+  if (typeof window.dcAnnounce === 'function') {
+    const fr = document.documentElement.lang === 'fr';
+    window.dcAnnounce(fr ? `Étape ${n} mise à jour (${doneSteps.size}/8).` : `Step ${n} updated (${doneSteps.size} of 8 complete).`);
+  }
+}
+
+function resetProgress() {
+  doneSteps.clear();
+  saveDone();
+  renderProgress();
+  if (typeof window.dcAnnounce === 'function') {
+    const fr = document.documentElement.lang === 'fr';
+    window.dcAnnounce(fr ? 'Progression réinitialisée.' : 'Checklist reset.');
+  }
+}
+
+function renderArchCopy() {
+  const fr = document.documentElement.lang === 'fr';
+  const isIntel = activeArch === 'intel';
+  const s1t = document.getElementById('arch-step1-title');
+  const s1b = document.getElementById('arch-step1-body');
+  const s3t = document.getElementById('arch-step3-title');
+  const s3b = document.getElementById('arch-step3-body');
+  const s6b = document.getElementById('arch-step6-body');
+  if (!s1t) return;
+
+  if (isIntel) {
+    s1t.textContent = fr ? 'Routage Mac Intel x86_64 (sans D3DMetal)' : 'Intel Mac x86_64 routing (honest DXVK path)';
+    s1b.textContent = fr
+      ? 'WindMac détecte votre Mac Intel x86_64, ignore automatiquement les drapeaux D3DMetal/MetalFX (réservés à Apple Silicon) et configure Wine x86_64 natif + DXVK (MoltenVK) sans Rosetta 2.'
+      : 'WindMac detects your Intel x86_64 Mac, skips Apple Silicon-only D3DMetal/MetalFX flags automatically, and routes bottles cleanly through native x86_64 Wine + DXVK (MoltenVK) with zero Rosetta 2.';
+    s3t.textContent = fr ? 'Exemple de base Mac Intel (Radeon Pro 580 / 5600M)' : 'Example Intel Mac baseline (Radeon Pro 580 / 5600M)';
+    s3b.textContent = fr
+      ? '1920×1080 · FSR 2 Qualité · Élevé · 60 Hz via DXVK. Pour les titres DX12 récents ou protégés par anti-triche noyau, WindMac recommande honnêtement Boot Camp Windows.'
+      : '1920×1080 · FSR 2 Quality · High · 60 Hz via DXVK. For brand-new DX12 or kernel anti-cheat titles, WindMac honestly advises Boot Camp on Intel Macs.';
+    s6b.textContent = fr
+      ? 'Sur Mac Intel, WindMac ignore les drapeaux MetalFX/D3DMetal dans cxbottle.conf tout en conservant la journalisation locale et le pont Bonjour (_windmac._tcp) pour piloter vos jeux depuis iPhone, iPad, Apple TV et Apple Watch.'
+      : 'On Intel Macs, WindMac skips MetalFX/D3DMetal flags in cxbottle.conf while keeping local session logging and the private Bonjour bridge (_windmac._tcp) for iPhone, iPad, Apple TV, and Apple Watch.';
+  } else {
+    s1t.textContent = fr ? 'Routage Apple Silicon (D3DMetal + MetalFX + MSync)' : 'Apple Silicon engine routing (D3DMetal + MetalFX + MSync)';
+    s1b.textContent = fr
+      ? 'WindMac détecte automatiquement votre bottle CrossOver 26+ (ou Whisky) et active D3DMetal, MetalFX Temporal Upscaling et MSync sans jamais embarquer de binaire Wine ou GPL.'
+      : 'WindMac detects your CrossOver 26+ bottle (or Whisky) automatically and configures D3DMetal, MetalFX Temporal Upscaling, and MSync without bundling Wine or GPL binaries.';
+    s3t.textContent = fr ? 'Exemple de base Apple Silicon (M2 Pro 16 Go)' : 'Example Apple Silicon baseline (M2 Pro 16 GB)';
+    s3b.textContent = fr
+      ? '2560×1440 · FSR 2 / MetalFX Qualité · Élevé · 120 Hz ProMotion. Le garde-fou ≤16 Go plafonne les textures AAA sous le seuil de swap (~13,7 Go) tout en gardant un rendu Retina très net.'
+      : '2560×1440 · FSR 2 / MetalFX Quality · High · 120 Hz ProMotion. The ≤16 GB guardrail caps AAA texture pools under the ~13.7 GB unified-memory swap cliff while keeping crisp Retina detail.';
+    s6b.textContent = fr
+      ? 'Par défaut, WindMac garde la superposition Metal cachée (MTL_HUD_ENABLED=0) tout en enregistrant vos vrais FPS et 1% low. Utilisez ⌘⇧H pour l’afficher à l’écran, ou activez iPhone & Streaming (⌘6) pour le jumelage Bonjour à 6 chiffres.'
+      : 'By default WindMac keeps the Metal overlay hidden (MTL_HUD_ENABLED=0) while logging real FPS and 1% lows after each session. Press ⌘⇧H anytime to toggle the overlay, or turn on iPhone & Streaming (⌘6) for 6-digit Bonjour pairing.';
+  }
+}
+
+function setArch(arch) {
+  activeArch = arch === 'intel' ? 'intel' : 'arm';
+  const armBtn = document.getElementById('arch-arm');
+  const intelBtn = document.getElementById('arch-intel');
+  if (armBtn) {
+    armBtn.classList.toggle('active', activeArch === 'arm');
+    armBtn.setAttribute('aria-pressed', activeArch === 'arm' ? 'true' : 'false');
+  }
+  if (intelBtn) {
+    intelBtn.classList.toggle('active', activeArch === 'intel');
+    intelBtn.setAttribute('aria-pressed', activeArch === 'intel' ? 'true' : 'false');
+  }
+  renderArchCopy();
+}
+
+function swapShot(btn, imgId, src, caption) {
+  const group = btn.closest('.segmented');
+  if (group) {
+    group.querySelectorAll('button').forEach(b => {
+      b.classList.remove('active');
+      b.setAttribute('aria-pressed', 'false');
+    });
+  }
+  btn.classList.add('active');
+  btn.setAttribute('aria-pressed', 'true');
+  const img = document.getElementById(imgId);
+  if (img) img.src = src;
+  const cap = document.getElementById(imgId + '-cap');
+  if (cap) cap.textContent = caption;
+}
+
+window.onWindMacLangChange = function () {
+  renderProgress();
+  renderArchCopy();
+};
+
+document.addEventListener('DOMContentLoaded', function () {
+  renderProgress();
+  renderArchCopy();
+});
+</script>
+</body>
+</html>

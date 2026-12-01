@@ -163,6 +163,30 @@
       label();
     });
   }
+
+  // Fluid sticky-header scroll progress bar + scrolled state (GPU scaleX, rAF throttled).
+  var header = document.querySelector('.site-header');
+  var prog = document.querySelector('[data-scroll-progress]');
+  if (header || prog) {
+    var raf = 0;
+    var updateScroll = function () {
+      raf = 0;
+      var y = window.scrollY || document.documentElement.scrollTop || 0;
+      if (header) header.classList.toggle('is-scrolled', y > 16);
+      if (prog && !reduce) {
+        var max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        var pct = Math.min(1, Math.max(0, y / max));
+        prog.style.transform = 'scaleX(' + pct.toFixed(4) + ')';
+      }
+    };
+    updateScroll();
+    window.addEventListener('scroll', function () {
+      if (!raf) raf = requestAnimationFrame(updateScroll);
+    }, { passive: true });
+    window.addEventListener('resize', function () {
+      if (!raf) raf = requestAnimationFrame(updateScroll);
+    }, { passive: true });
+  }
 })();
 
 /* Phone and tablet menu: a native <details class="nav-sheet"> in the header, so it opens without this script.

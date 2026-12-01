@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OrbitAtlas · D-CREATIONS Showroom</title>
+<meta name="description" content="OrbitAtlas (orbitatlas.ai): independent AI observatory covering 13,731 verified companies, 10,154 models, 482 GPU clusters, 4,349 local hardware fits, and 815 free API routes.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="canonical" href="https://dcreations.fr/orbitatlas/">
+<style>
+  :root { --bg: #f6f6f4; --card: #ffffff; --text: #111111; --text-2: #555555; --line: #e2e2de; --accent: #ea580c; --accent-soft: rgba(234,88,12,.10); }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #0c0c0e; --card: #151518; --text: #f4f4f5; --text-2: #a1a1aa; --line: #27272a; --accent: #fb923c; --accent-soft: rgba(251,146,60,.14); }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+  header { display: flex; justify-content: space-between; align-items: center; padding: 22px 0; font-size: 14px; border-bottom: 1px solid var(--line); }
+  header a { color: var(--text-2); text-decoration: none; font-weight: 500; }
+  header a:hover { color: var(--text); }
+  .lang button { background: var(--card); border: 1px solid var(--line); color: var(--text); border-radius: 999px; padding: 5px 14px; font: inherit; cursor: pointer; }
+  .hero { display: grid; grid-template-columns: 156px 1fr; gap: 32px; align-items: center; padding: 44px 0 36px; }
+  .logo { width: 156px; height: 156px; border-radius: 32px; background: var(--card); border: 1px solid var(--line); display: grid; place-items: center; box-shadow: 0 14px 40px rgba(0,0,0,.10); }
+  .logo img { width: 104px; height: 104px; }
+  .badge { display: inline-flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 600; color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: 4px 12px; margin-bottom: 14px; }
+  h1 { font-size: 44px; line-height: 1.08; margin: 0 0 14px; letter-spacing: -0.025em; }
+  .lead { font-size: 18px; color: var(--text-2); margin: 0; max-width: 680px; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px; margin: 28px 0 40px; }
+  .kpi { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; }
+  .kpi .num { font-size: 30px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; }
+  .kpi .lbl { font-size: 13px; color: var(--text-2); margin-top: 6px; }
+  h2 { font-size: 24px; margin: 48px 0 18px; letter-spacing: -0.015em; }
+  .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+  .shot { background: var(--card); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; }
+  .shot.wide { grid-column: 1 / -1; }
+  .shot img { width: 100%; height: auto; display: block; border-bottom: 1px solid var(--line); }
+  .shot figcaption { padding: 14px 16px; font-size: 14px; color: var(--text-2); }
+  .shot figcaption strong { color: var(--text); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; }
+  .card h3 { margin: 0 0 8px; font-size: 17px; }
+  .card p { margin: 0; color: var(--text-2); font-size: 14.5px; }
+  footer { margin: 64px 0 36px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 13px; color: var(--text-2); }
+  [data-l="fr"] { display: none; }
+  html[lang="fr"] [data-l="en"] { display: none; }
+  html[lang="fr"] [data-l="fr"] { display: revert; }
+  @media (max-width: 720px) {
+    .hero { grid-template-columns: 1fr; }
+    .logo { width: 112px; height: 112px; border-radius: 24px; }
+    .logo img { width: 74px; height: 74px; }
+    h1 { font-size: 34px; }
+    .gallery { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a href="/" data-l="en">&larr; D-CREATIONS</a>
+    <a href="/fr/projets/" data-l="fr">&larr; D-CREATIONS</a>
+    <span class="lang"><button type="button" id="lang" aria-label="Switch language / Changer de langue">FR</button></span>
+  </header>
+
+  <section class="hero">
+    <div class="logo"><img src="logo.svg" alt="OrbitAtlas logo"></div>
+    <div>
+      <span class="badge" data-l="en">orbitatlas.dev · Live on Cloudflare Pages · Stripe EUR</span>
+      <span class="badge" data-l="fr">orbitatlas.dev · En ligne sur Cloudflare Pages · Stripe EUR</span>
+      <h1>OrbitAtlas</h1>
+      <p class="lead" data-l="en">An independent AI observatory mapping 13,731 verified organizations, 10,154 cataloged models, 482 hyperscale GPU clusters, 4,349 local hardware fits, and 815 free API routes across ten fast, privacy-first pages.</p>
+      <p class="lead" data-l="fr">Un observatoire indépendant de l’IA cartographiant 13 731 organisations vérifiées, 10 154 modèles, 482 supercalculateurs GPU, 4 349 compatibilités matérielles locales et 815 routes d’API gratuites sur dix pages rapides et respectueuses de la vie privée.</p>
+      <p style="margin-top:16px;display:flex;flex-wrap:wrap;gap:12px;">
+        <a href="https://orbitatlas.pages.dev/" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;padding:10px 18px;border-radius:999px;background:#d4421a;color:#fff;font-weight:600;text-decoration:none;" data-l="en">Open Live Observatory &rarr;</a>
+        <a href="https://orbitatlas.pages.dev/" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;padding:10px 18px;border-radius:999px;background:#d4421a;color:#fff;font-weight:600;text-decoration:none;" data-l="fr">Ouvrir l’observatoire &rarr;</a>
+        <a href="https://orbitatlas.pages.dev/pricing" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;padding:10px 18px;border-radius:999px;border:1px solid currentColor;font-weight:600;text-decoration:none;" data-l="en">Pricing, MCP &amp; B2B</a>
+        <a href="https://orbitatlas.pages.dev/pricing" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;padding:10px 18px;border-radius:999px;border:1px solid currentColor;font-weight:600;text-decoration:none;" data-l="fr">Tarifs, MCP &amp; B2B</a>
+      </p>
+    </div>
+  </section>
+
+  <div class="kpis">
+    <div class="kpi"><div class="num">13,731</div><div class="lbl" data-l="en">Verified AI companies</div><div class="lbl" data-l="fr">Entreprises IA vérifiées</div></div>
+    <div class="kpi"><div class="num">10,154</div><div class="lbl" data-l="en">Cataloged models</div><div class="lbl" data-l="fr">Modèles catalogués</div></div>
+    <div class="kpi"><div class="num">482</div><div class="lbl" data-l="en">GPU &amp; TPU clusters</div><div class="lbl" data-l="fr">Clusters GPU &amp; TPU</div></div>
+    <div class="kpi"><div class="num">4,349</div><div class="lbl" data-l="en">Fit 44 GB local RAM</div><div class="lbl" data-l="fr">Compatibles 44 Go local</div></div>
+    <div class="kpi"><div class="num">815</div><div class="lbl" data-l="en">Free APIs &amp; routes</div><div class="lbl" data-l="fr">API &amp; routes gratuites</div></div>
+  </div>
+
+  <h2 data-l="en">Inside the Observatory</h2>
+  <h2 data-l="fr">Dans l’observatoire</h2>
+  <div class="gallery">
+    <figure class="shot wide">
+      <img src="assets/orbitatlas-home.webp" alt="OrbitAtlas home overview" loading="eager">
+      <figcaption data-l="en"><strong>Overview —</strong> Unified benchmarks, intelligence, speed, and input price comparisons with instant Cmd+K search and Auto / White / Black theme modes.</figcaption>
+      <figcaption data-l="fr"><strong>Vue d’ensemble —</strong> Benchmarks unifiés, intelligence, vitesse et tarifs avec recherche Cmd+K instantanée et thèmes Auto / Blanc / Noir.</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/orbitatlas-manufacturers.webp" alt="OrbitAtlas silicon and manufacturers" loading="lazy">
+      <figcaption data-l="en"><strong>Silicon &amp; Chipmakers —</strong> Wafer-scale accelerators, hyperscale clusters, and local unified-memory silicon across 14 makers.</figcaption>
+      <figcaption data-l="fr"><strong>Silicium &amp; Fabricants —</strong> Accélérateurs wafer, clusters hyperscale et silicium à mémoire unifiée sur 14 fabricants.</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/orbitatlas-supercomputers.webp" alt="OrbitAtlas supercomputers" loading="lazy">
+      <figcaption data-l="en"><strong>482 GPU Supercomputers —</strong> Architecture-tagged cluster directory with accelerator icons and FLOPS scale.</figcaption>
+      <figcaption data-l="fr"><strong>482 Supercalculateurs GPU —</strong> Annuaire des clusters par architecture avec icônes d’accélérateurs et puissance.</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/orbitatlas-companies.webp" alt="OrbitAtlas verified companies" loading="lazy">
+      <figcaption data-l="en"><strong>Verified Companies —</strong> Ecosystem mosaic with 166 official SVG logos and zero synthetic placeholder rows.</figcaption>
+      <figcaption data-l="fr"><strong>Entreprises vérifiées —</strong> Mosaïque de l’écosystème avec 166 logos SVG officiels et zéro donnée factice.</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/orbitatlas-mobile.webp" alt="OrbitAtlas mobile view" loading="lazy">
+      <figcaption data-l="en"><strong>Mobile Ready —</strong> Crisp 390px layout with zero horizontal overflow and full navigation drawer.</figcaption>
+      <figcaption data-l="fr"><strong>Prêt pour mobile —</strong> Mise en page 390px nette sans débordement horizontal ni perte d’information.</figcaption>
+    </figure>
+  </div>
+
+  <h2 data-l="en">Nine Dedicated Pages</h2>
+  <h2 data-l="fr">Neuf pages dédiées</h2>
+  <div class="grid">
+    <div class="card">
+      <h3 data-l="en">Models &amp; Local Fit</h3><h3 data-l="fr">Modèles &amp; Local Fit</h3>
+      <p data-l="en">Compare frontier APIs alongside 4,349 open-weight models scored for Q4/Q8/FP16 memory fit on consumer Macs and workstations.</p>
+      <p data-l="fr">Comparez les API de pointe aux 4 349 modèles open-weight évalués en Q4/Q8/FP16 pour Mac et postes de travail locaux.</p>
+    </div>
+    <div class="card">
+      <h3 data-l="en">Companies, Silicon &amp; Clusters</h3><h3 data-l="fr">Entreprises, Silicium &amp; Clusters</h3>
+      <p data-l="en">Browse 13,731 verified organizations, 14 hardware makers, and 482 global AI supercomputers with official SVG marks and custom hardware visuals.</p>
+      <p data-l="fr">Parcourez 13 731 organisations vérifiées, 14 fabricants matériels et 482 supercalculateurs IA mondiaux avec logos SVG officiels.</p>
+    </div>
+    <div class="card">
+      <h3 data-l="en">Free APIs, Methodology &amp; Privacy</h3><h3 data-l="fr">API gratuites, Méthodologie &amp; Confidentialité</h3>
+      <p data-l="en">815 free API routes with TokenHub vault notes, transparent source provenance, zero tracking cookies, and a full GDPR-ready Privacy Policy.</p>
+      <p data-l="fr">815 routes d’API gratuites, provenance transparente des sources, zéro cookie de suivi et politique de confidentialité complète.</p>
+    </div>
+  </div>
+
+  <footer>
+    <span data-l="en">Designed and built by Daniel Madac, D-CREATIONS, Montpellier · OrbitAtlas (orbitatlas.ai).</span>
+    <span data-l="fr">Conçu et réalisé par Daniel Madac, D-CREATIONS, Montpellier · OrbitAtlas (orbitatlas.ai).</span>
+  </footer>
+</div>
+<script>
+  (function () {
+    var root = document.documentElement, btn = document.getElementById('lang');
+    var saved = null; try { saved = localStorage.getItem('orbitatlas-showroom-lang'); } catch (e) {}
+    var lang = saved || (/^fr/i.test(navigator.language) ? 'fr' : 'en');
+    function set(l) { root.lang = l; btn.textContent = l === 'fr' ? 'EN' : 'FR'; }
+    set(lang);
+    btn.addEventListener('click', function () {
+      lang = lang === 'fr' ? 'en' : 'fr';
+      try { localStorage.setItem('orbitatlas-showroom-lang', lang); } catch (e) {}
+      set(lang);
+    });
+  })();
+</script>
+</body>
+</html>
