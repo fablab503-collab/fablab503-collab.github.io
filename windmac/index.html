@@ -619,7 +619,7 @@
 
           <div class="sha-bar">
             <span class="badge">SHA-256</span>
-            <code class="sha-hash" id="dmg-sha">1908aff1c7f260953c699abab3220129efb8ac495ffd5b5badbf7a9bb9e4c230</code>
+            <code class="sha-hash" id="dmg-sha">bf114790ef3368c29a6a743661fc1643cc3215c71d5988447829c1346edd2add</code>
             <button type="button" class="btn btn-subtle btn-sm" data-copy-target="dmg-sha">
               <svg data-icon-copy viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
               <svg data-icon-check viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none"><polyline points="20 6 9 17 4 12"/></svg>
@@ -1149,6 +1149,93 @@ try {
   if (saved === 'fr') setLang('fr');
   else { updateEstimator(); renderCatalog(); }
 } catch (e) { updateEstimator(); renderCatalog(); }
+
+(() => {
+  const form = document.getElementById('code-verify-form');
+  const inputEl = document.getElementById('code-verify-input');
+  const resultEl = document.getElementById('code-verify-result');
+  if (!form || !inputEl || !resultEl) return;
+
+  let poolPromise = null;
+  const normalizeCode = (raw) => String(raw || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+  const formatCode = (norm) => norm.slice(0, 16).replace(/(.{4})(?=.)/g, '$1-');
+
+  function showResult(kind, msg) {
+    resultEl.hidden = false;
+    resultEl.className = 'verify-result ' + (kind === 'valid' ? 'is-valid' : 'is-invalid');
+    resultEl.textContent = msg;
+  }
+
+  function loadPool() {
+    if (!poolPromise) {
+      poolPromise = fetch('license-hashes.json', { cache: 'default' })
+        .then((res) => {
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          return res.json();
+        })
+        .then((data) => {
+          if (!data || typeof data.salt !== 'string' || !Array.isArray(data.hashes)) {
+            throw new Error('Invalid hash pool');
+          }
+          return {
+            salt: data.salt,
+            set: new Set(data.hashes.map((h) => String(h).toLowerCase()))
+          };
+        })
+        .catch((err) => {
+          poolPromise = null;
+          throw err;
+        });
+    }
+    return poolPromise;
+  }
+
+  async function sha256Hex(text) {
+    const bytes = new TextEncoder().encode(text);
+    const buf = await crypto.subtle.digest('SHA-256', bytes);
+    return Array.from(new Uint8Array(buf), (b) => b.toString(16).padStart(2, '0')).join('');
+  }
+
+  inputEl.addEventListener('input', () => {
+    const formatted = formatCode(normalizeCode(inputEl.value));
+    if (inputEl.value !== formatted) inputEl.value = formatted;
+  });
+
+  form.addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const fr = (typeof currentLang !== 'undefined' && currentLang === 'fr');
+    const norm = normalizeCode(inputEl.value);
+    if (norm.length !== 16 || !norm.startsWith('WM70')) {
+      showResult('invalid', fr ? 'Format attendu : WM70-XXXX-XXXX-XXXX.' : 'Expected format: WM70-XXXX-XXXX-XXXX.');
+      return;
+    }
+    inputEl.value = formatCode(norm);
+    if (!window.crypto || !window.crypto.subtle) {
+      showResult('invalid', fr
+        ? 'Vérification SHA-256 indisponible dans ce navigateur. Vérifiez votre code dans WindMac → Réglages → Licence.'
+        : 'SHA-256 verification is unavailable in this browser. Verify your code in WindMac → Settings → License.');
+      return;
+    }
+    try {
+      const pool = await loadPool();
+      const digest = await sha256Hex(pool.salt + norm);
+      const masked = `WM70-••••-••••-${norm.slice(12, 16)}`;
+      if (pool.set.has(digest)) {
+        showResult('valid', fr
+          ? `Code à vie WindMac 8.0 valide (${masked}). Ouvrez WindMac → Réglages → Licence sur votre Mac pour l’activer.`
+          : `Valid WindMac 8.0 Lifetime code (${masked}). Open WindMac → Settings → License on your Mac to activate.`);
+      } else {
+        showResult('invalid', fr
+          ? 'Code introuvable dans nos 1 000 codes fondateurs. Vérifiez la saisie ou écrivez à contact@dcreations.fr.'
+          : 'Code not found in our 1,000 founding codes. Check for typos or email contact@dcreations.fr.');
+      }
+    } catch (err) {
+      showResult('invalid', fr
+        ? 'Impossible de charger la liste des empreintes. Réessayez ou activez le code directement dans WindMac.'
+        : 'Could not load the hash list. Retry or activate the code directly in WindMac.');
+    }
+  });
+})();
 </script>
 </body>
 </html>
