@@ -166,6 +166,50 @@
     </div>
   </section>
 
+  <!-- WINDOWS GAMERS ON MAC: VIDEO SHOWCASE & PC-VS-MAC COMPARISON -->
+  <section id="windows-gamers" class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 data-i18n="sw_title">Moving from a Windows gaming PC? Keep your Mac.</h2>
+        <p data-i18n="sw_desc">Replace a noisy €1,200+ Windows tower with silent Retina &amp; MetalFX presets tuned for your exact Mac hardware — plus full PS5 DualSense, external 4TB SSD Steam folders, and 33 built-in retro consoles.</p>
+      </div>
+
+      <div class="switcher-layout">
+        <div class="switcher-video-card">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+            <strong data-i18n="sw_vid_title">WindMac Studio 8.0 in 14 seconds</strong>
+            <span class="badge mono">1280×720 · MP4</span>
+          </div>
+          <video class="switcher-video" controls muted autoplay loop playsinline preload="metadata" poster="assets/marketing/01_hero_windows_to_mac_16x9.jpg">
+            <source src="assets/marketing/windmac-8-hero-preview-web.mp4" type="video/mp4">
+          </video>
+          <p class="muted" style="margin:0;font-size:0.9375rem" data-i18n="sw_vid_sub">Recorded around real Apple Silicon telemetry (59.2 FPS RDR2 @ 1440p) and native Command Center workflows. Zero accounts or monthly fees.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;padding-top:4px">
+            <a class="btn btn-primary" href="#download" data-i18n="sw_cta_dl">Try 7 Days Free (21.5 MB)</a>
+            <a class="btn btn-ghost" href="https://donate.stripe.com/5kQfZg6Wv4Pn8J89SDe3e0c" target="_blank" rel="noopener" data-i18n="sw_cta_stripe">Founding €9.99 Lifetime vs €1,200+ PC</a>
+          </div>
+        </div>
+
+        <div class="switcher-compare-grid">
+          <article class="switcher-visual-card">
+            <img src="assets/marketing/02_split_pc_tower_vs_macbook_16x9.jpg" alt="Side-by-side comparison of a bulky Windows gaming PC tower versus a sleek MacBook Pro with an external SSD and PS5 DualSense controller" width="1280" height="714" loading="lazy" decoding="async">
+            <div class="switcher-visual-body">
+              <strong data-i18n="sw_pc_title">Loud Windows Tower vs One Silent Mac</strong>
+              <p class="muted" style="margin:0;font-size:0.9rem" data-i18n="sw_pc_sub">Stop juggling INI edits or maintaining a second desktop PC. WindMac auto-tunes 5 engines with atomic rollback backups.</p>
+            </div>
+          </article>
+          <article class="switcher-visual-card">
+            <img src="assets/marketing/03_universal_gaming_desk_16x9.jpg" alt="Minimalist Mac gaming desk with MacBook Pro, 4TB external SSD over USB-C, and PS5 DualSense controller" width="1280" height="714" loading="lazy" decoding="async">
+            <div class="switcher-visual-body">
+              <strong data-i18n="sw_desk_title">Steam + Local .exe + 33 Consoles + DualSense</strong>
+              <p class="muted" style="margin:0;font-size:0.9rem" data-i18n="sw_desk_sub">Detects CrossOver/Steam libraries on external 4TB drives and pairs keyboard or PS5 DualSense seamlessly.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ALL SETTINGS: 28-MAC ESTIMATOR + 5 ENGINE PATCHERS + 8 FORBIDDEN TRAPS -->
   <section id="settings" class="band-soft">
     <div class="wrap">
@@ -619,7 +663,7 @@
 
           <div class="sha-bar">
             <span class="badge">SHA-256</span>
-            <code class="sha-hash" id="dmg-sha">bf114790ef3368c29a6a743661fc1643cc3215c71d5988447829c1346edd2add</code>
+            <code class="sha-hash" id="dmg-sha">178676a51529a1bfc43abb85074c71bd22d2b843c1adf4b1b26cef771aa73999</code>
             <button type="button" class="btn btn-subtle btn-sm" data-copy-target="dmg-sha">
               <svg data-icon-copy viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
               <svg data-icon-check viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none"><polyline points="20 6 9 17 4 12"/></svg>
@@ -748,7 +792,17 @@ const i18n = {
     dl_title: 'Download WindMac Studio 8.0',
     dl_sub: 'Signed Universal macOS 13+ installer (Apple Silicon M1–M5, A18 Pro & Intel x86_64) by D-CREATIONS. Includes a full 7-day free trial; open the DMG, drag WindMac into Applications, and eject the disk image before launching.',
     dl_btn0: 'Download WindMac-8.0.dmg', dl_btn_stripe: 'Support €9.99 · Unlock Lifetime', dl_btn1: '8-step install guide', dl_btn2: 'Support & FAQ', dl_btn3: 'Legal & clean-room',
-    dl_foot: 'Signed Developer ID Application: Daniel Madac (B7P7FR67VK). Requires your own CrossOver or Whisky installation and Steam account. WindMac never bundles Windows, Wine, Steam, or game files.'
+    dl_foot: 'Signed Developer ID Application: Daniel Madac (B7P7FR67VK). Requires your own CrossOver or Whisky installation and Steam account. WindMac never bundles Windows, Wine, Steam, or game files.',
+    sw_title: 'Moving from a Windows gaming PC? Keep your Mac.',
+    sw_desc: 'Replace a noisy €1,200+ Windows tower with silent Retina & MetalFX presets tuned for your exact Mac hardware — plus full PS5 DualSense, external 4TB SSD Steam folders, and 33 built-in retro consoles.',
+    sw_vid_title: 'WindMac Studio 8.0 in 14 seconds',
+    sw_vid_sub: 'Recorded around real Apple Silicon telemetry (59.2 FPS RDR2 @ 1440p) and native Command Center workflows. Zero accounts or monthly fees.',
+    sw_pc_title: 'Loud Windows Tower vs One Silent Mac',
+    sw_pc_sub: 'Stop juggling INI edits or maintaining a second desktop PC. WindMac auto-tunes 5 engines with atomic rollback backups.',
+    sw_desk_title: 'Steam + Local .exe + 33 Consoles + DualSense',
+    sw_desk_sub: 'Detects CrossOver/Steam libraries on external 4TB drives and pairs keyboard or PS5 DualSense seamlessly.',
+    sw_cta_dl: 'Try 7 Days Free (21.5 MB)',
+    sw_cta_stripe: 'Founding €9.99 Lifetime vs €1,200+ PC'
   },
   fr: {
     nav_overview: 'Aperçu', nav_settings: 'Tous les réglages', nav_workspaces: 'Espaces',
@@ -811,7 +865,17 @@ const i18n = {
     dl_title: 'Télécharger WindMac Studio 8.0',
     dl_sub: 'Installateur macOS 13+ Universel signé (Apple Silicon M1–M5, A18 Pro & Intel x86_64) par D-CREATIONS. Essai gratuit 7 jours inclus : ouvrez le DMG, glissez WindMac dans Applications puis éjectez l’image disque.',
     dl_btn0: 'Télécharger WindMac-8.0.dmg', dl_btn_stripe: 'Soutenir 9,99 € · Débloquer à vie', dl_btn1: 'Guide en 8 étapes', dl_btn2: 'Support & FAQ', dl_btn3: 'Mentions & clean-room',
-    dl_foot: 'Signé Developer ID Application : Daniel Madac (B7P7FR67VK). Nécessite votre propre installation CrossOver ou Whisky et un compte Steam. WindMac ne fournit ni Windows, ni Wine, ni Steam, ni fichiers de jeu.'
+    dl_foot: 'Signé Developer ID Application : Daniel Madac (B7P7FR67VK). Nécessite votre propre installation CrossOver ou Whisky et un compte Steam. WindMac ne fournit ni Windows, ni Wine, ni Steam, ni fichiers de jeu.',
+    sw_title: 'Vous quittez un PC gamer Windows ? Gardez votre Mac.',
+    sw_desc: 'Remplacez une tour Windows bruyante à plus de 1 200 € par des réglages Retina & MetalFX silencieux calibrés pour votre Mac, avec manette PS5 DualSense, SSD 4 To externe et 33 consoles rétro intégrées.',
+    sw_vid_title: 'WindMac Studio 8.0 en 14 secondes',
+    sw_vid_sub: 'Construit autour de la vraie télémétrie Apple Silicon (59,2 FPS sur RDR2 en 1440p) et du Command Center natif. Zéro compte et zéro abonnement.',
+    sw_pc_title: 'Tour Windows bruyante vs Un seul Mac silencieux',
+    sw_pc_sub: 'Finis les réglages INI hasardeux ou le second PC encombrant. WindMac optimise 5 moteurs avec sauvegardes automatiques.',
+    sw_desk_title: 'Steam + .exe locaux + 33 consoles + DualSense',
+    sw_desk_sub: 'Détecte vos bibliothèques Steam sur SSD 4 To externe et prend en charge clavier et manette PS5 DualSense sans friction.',
+    sw_cta_dl: 'Essai gratuit 7 jours (21,5 Mo)',
+    sw_cta_stripe: 'Accès à vie fondateur 9,99 € vs PC à 1 200 €+'
   }
 };
 
@@ -1235,6 +1299,31 @@ try {
         : 'Could not load the hash list. Retry or activate the code directly in WindMac.');
     }
   });
+})();
+
+(() => {
+  try {
+    const q = new URLSearchParams(window.location.search);
+    const utm = {};
+    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach((k) => {
+      const v = q.get(k);
+      if (v) utm[k] = v;
+    });
+    if (Object.keys(utm).length > 0) {
+      sessionStorage.setItem('windmac_utm', JSON.stringify(utm));
+    }
+    const stored = sessionStorage.getItem('windmac_utm');
+    if (stored) {
+      const parsed = JSON.parse(stored);
+      document.querySelectorAll('a[href^="https://donate.stripe.com/"]').forEach((a) => {
+        const u = new URL(a.href);
+        if (parsed.utm_source && !u.searchParams.has('client_reference_id')) {
+          u.searchParams.set('client_reference_id', `${parsed.utm_source}_${parsed.utm_campaign || 'windmac8'}`.slice(0, 64));
+          a.href = u.toString();
+        }
+      });
+    }
+  } catch (e) {}
 })();
 </script>
 </body>

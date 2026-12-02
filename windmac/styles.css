@@ -1510,6 +1510,54 @@ tbody tr:hover td { background: var(--bg-soft); }
   color: var(--text-3);
 }
 
+/* Windows Switcher Showcase & Video Band */
+.switcher-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 24px;
+  align-items: start;
+}
+.switcher-video-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  padding: 16px;
+  display: grid;
+  gap: 12px;
+}
+.switcher-video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-sm);
+  background: #05080f;
+  display: block;
+}
+.switcher-compare-grid {
+  display: grid;
+  gap: 16px;
+}
+.switcher-visual-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: grid;
+}
+.switcher-visual-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.switcher-visual-body {
+  padding: 18px 20px;
+  display: grid;
+  gap: 8px;
+}
+@media (max-width: 960px) {
+  .switcher-layout { grid-template-columns: 1fr; }
+}
+
 /* Responsive Breakpoints (tested down to 360px) */
 @media (max-width: 1140px) {
   .site-nav { display: none; }
